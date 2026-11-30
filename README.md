@@ -21,34 +21,6 @@ validation with the method unchanged).
 
 ---
 
-## Paper figures
-
-Graphical abstract:
-
-<p align="center">
-  <a href="figures/graphical_abstract.png"><img src="figures/graphical_abstract.png" width="720" alt="Graphical abstract"></a>
-</p>
-
-Main figures (click any figure for full resolution):
-
-| | |
-|---|---|
-| [![Fig 1](figures/fig1_framework.png)](figures/fig1_framework.png) **Fig. 1** Framework & statistical engine | [![Fig 2](figures/fig2_drug_effect.png)](figures/fig2_drug_effect.png) **Fig. 2** Drug effect & cross-line transfer |
-| [![Fig 3](figures/fig3_brain_forecast.png)](figures/fig3_brain_forecast.png) **Fig. 3** Biphasic brain-organoid forecasting | [![Fig 4](figures/fig4_generative.png)](figures/fig4_generative.png) **Fig. 4** Generative layer: trajectories → joint state |
-| [![Fig 5](figures/fig5_retina.png)](figures/fig5_retina.png) **Fig. 5** External validation & dose axis (retina) | [![Fig 6](figures/fig6_design.png)](figures/fig6_design.png) **Fig. 6** In-silico experiment design |
-
-<details>
-<summary>Supplementary figures (click to expand)</summary>
-
-| | |
-|---|---|
-| [![S1](figures/figS1_spheroid.png)](figures/figS1_spheroid.png) **S1** Spheroid growth fits & PCA | [![S2](figures/figS2_masks.png)](figures/figS2_masks.png) **S2** Mask validation & montage |
-| [![S3](figures/figS3_counterfactual.png)](figures/figS3_counterfactual.png) **S3** Generative v1 & counterfactuals | [![S4](figures/figS4_scratch.png)](figures/figS4_scratch.png) **S4** Scratch-assay prototype |
-
-</details>
-
----
-
 ## Two one-command entry points
 
 ### 1 · Reviewer mode — reproduce the paper (bundled data, no downloads)
@@ -163,7 +135,6 @@ OrganoTwin/
 │   ├── repro.py              # paper-reproduction steps (child processes)
 │   └── _runner.py            # light orchestrator (no scientific imports)
 ├── data_bundled/             # ~170 KB of CC-BY-4.0 data (see its README)
-├── figures/                  # paper figures (600-dpi plates, PNG)
 ├── scripts/
 │   ├── download_external_data.py   # Zenodo/figshare: retina 400MB, brain 974MB, ...
 │   └── legacy_research/            # the 21 original exploratory scripts (archive)
