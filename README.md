@@ -23,6 +23,14 @@ validation with the method unchanged).
 
 ## Two one-command entry points
 
+Bash shortcuts (Linux/macOS/WSL/Git-Bash), equivalent to the commands below:
+
+```bash
+./reproduce.sh               # paper reproduction, PASS/FAIL table (--full for external retina)
+./report.sh my_features.csv  # your CSV -> self-contained HTML report
+./test.sh                    # 23 unit tests incl. paper-number guards
+```
+
 ### 1 · Reviewer mode — reproduce the paper (bundled data, no downloads)
 
 ```bash
@@ -124,6 +132,9 @@ virt = gen.generate_group("A375", 96, treatment="drug", donors=["B", "C"], regim
 
 ```
 OrganoTwin/
+├── reproduce.sh              # bash shortcut: reviewer mode (one click)
+├── report.sh                 # bash shortcut: biologist mode (CSV -> HTML report)
+├── test.sh                   # bash shortcut: unit tests
 ├── reproduce_paper.py        # entry 1: reviewer mode (bundled data -> PASS/FAIL)
 ├── run_analysis.py           # entry 2: biologist mode (CSV -> HTML report)
 ├── virtual_organoid/
