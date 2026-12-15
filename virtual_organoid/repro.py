@@ -645,36 +645,147 @@ def step10_horizon_robustness(out: Path, ck: Checker):
     return tab
 
 
+# ----------------------------------------------------------------------------
+# step 11 -- cross-batch generalization (leave-one-experiment-out) and
+# horizon-resolved error on the external retinal cohort (paper Fig. 5, I and J;
+# table S7). Needs the full retina CSV (bundled mode skips it).
+# ----------------------------------------------------------------------------
+def step11_retina_cross_batch(path: Path, out: Path, ck: Checker):
+    from sklearn.model_selection import KFold, LeaveOneOut, cross_val_predict
+    from sklearn.ensemble import RandomForestRegressor
+    from sklearn.neighbors import KNeighborsRegressor
+    from sklearn.gaussian_process import GaussianProcessRegressor
+    from sklearn.gaussian_process.kernels import RBF, WhiteKernel, ConstantKernel
+    df = pd.read_csv(path, usecols=["experiment", "well", "position", "loop", "Condition", "area"])
+    df["t"] = df.loop.str.slice(2).astype(int)
+    df["org"] = df.experiment + "_" + df.well + "_" + df.position.astype(str)
+    df["dose"] = df.Condition.map({"0nM": 0, "1nM": 1, "2nM": 2, "4nM": 4})
+    rows, meta = [], []
+    for org, s in df.groupby("org"):
+        s = s.sort_values("t")
+        if s.t.max() < 132 or len(s) < 120:
+            continue
+        rows.append(np.interp(GRID, s.t.values, s.area.values))
+        meta.append((s.dose.iloc[0], s.experiment.iloc[0]))
+    A = np.array(rows)
+    M = pd.DataFrame(meta, columns=["dose", "experiment"])
+    n = len(A)
+    eidx = [i for i, t in enumerate(GRID) if t <= 72]
+    lidx = [i for i, t in enumerate(GRID) if t > 72]
+    L = np.log(A)
+    anchor = A[:, eidx[-1]]
+    foldL = A[:, lidx] / anchor[:, None]
+    dose, exp = M.dose.values, M.experiment.values
+    Xe, Yl_log = L[:, eidx], L[:, lidx]
+    late_t = np.array([GRID[j] for j in lidx], float)
+    early_t = np.array([GRID[j] for j in eidx], float)
+
+    def pct_err(pred, act):
+        return np.abs(pred - act) / act * 100
+
+    # ---- (A) leave-one-experiment-out ----
+    per = {k: np.full(n, np.nan) for k in
+           ["regime(dose) within-batch", "regime(dose) cross-batch", "regime(global) cross-batch",
+            "kNN cross-batch", "RandomForest cross-batch"]}
+    for e in sorted(M.experiment.unique()):
+        tr = np.where(exp != e)[0]
+        knn = KNeighborsRegressor(n_neighbors=15).fit(Xe[tr], Yl_log[tr])
+        rf = RandomForestRegressor(n_estimators=120, random_state=0, n_jobs=-1).fit(Xe[tr], Yl_log[tr])
+        for i in np.where(exp == e)[0]:
+            act = A[i, lidx]
+            same = tr[dose[tr] == dose[i]]
+            per["regime(dose) cross-batch"][i] = np.median(pct_err(anchor[i] * foldL[same].mean(0), act))
+            per["regime(global) cross-batch"][i] = np.median(pct_err(anchor[i] * foldL[tr].mean(0), act))
+            per["kNN cross-batch"][i] = np.median(pct_err(np.exp(knn.predict(Xe[i:i + 1])[0]), act))
+            per["RandomForest cross-batch"][i] = np.median(pct_err(np.exp(rf.predict(Xe[i:i + 1])[0]), act))
+            sb = np.where((exp == e) & (dose == dose[i]))[0]
+            sb = sb[sb != i]
+            if len(sb):
+                per["regime(dose) within-batch"][i] = np.median(pct_err(anchor[i] * foldL[sb].mean(0), act))
+    per_df = pd.DataFrame(per)
+    per_df.insert(0, "experiment", exp)
+    per_df.insert(1, "dose", dose)
+    per_df.to_csv(out / "retina_cross_batch_per_organoid.csv", index=False)
+    pooled = per_df[list(per)].median()
+    by_exp = per_df.groupby("experiment")[list(per)].median()
+    by_exp["n"] = per_df.groupby("experiment").size()
+    by_exp.round(3).to_csv(out / "retina_cross_batch_by_experiment.csv")
+    for k, v in [("regime(dose) cross-batch", 4.86), ("regime(dose) within-batch", 3.22),
+                 ("kNN cross-batch", 7.00), ("RandomForest cross-batch", 6.60),
+                 ("regime(global) cross-batch", 9.45)]:
+        ck.check(f"retina cross-batch {k}", pooled[k], v, 0.5)
+
+    # ---- (B) error vs horizon (LOO) with cross-batch overlay ----
+    models = ["regime(dose)", "regime(dose), cross-batch", "kNN", "RandomForest",
+              "regime(global)", "logistic", "persistence", "GP"]
+    err = {m: np.full((n, len(lidx)), np.nan) for m in models}
+    cv = KFold(5, shuffle=True, random_state=0)
+    pk = np.exp(cross_val_predict(KNeighborsRegressor(n_neighbors=15), Xe, Yl_log, cv=cv))
+    pr = np.exp(cross_val_predict(RandomForestRegressor(n_estimators=120, random_state=0, n_jobs=-1),
+                                  Xe, Yl_log, cv=cv))
+    kern = ConstantKernel(1.0) * RBF(10) + WhiteKernel(0.01)
+    for tr, te in LeaveOneOut().split(np.arange(n)):
+        i = te[0]
+        act = A[i, lidx]
+        y = A[i, eidx]
+        err["persistence"][i] = pct_err(np.full(len(lidx), anchor[i]), act)
+        try:
+            p, _ = curve_fit(logistic, early_t, y, p0=[y.max() * 1.2, .05, 72],
+                             bounds=([y.max() * .4, 1e-3, 0], [y.max() * 10, 1, 200]), maxfev=10000)
+            err["logistic"][i] = pct_err(logistic(late_t, *p), act)
+        except Exception:
+            pass
+        same = tr[dose[tr] == dose[i]]
+        err["regime(dose)"][i] = pct_err(anchor[i] * foldL[same].mean(0), act)
+        err["regime(global)"][i] = pct_err(anchor[i] * foldL[tr].mean(0), act)
+        err["kNN"][i] = pct_err(pk[i], act)
+        err["RandomForest"][i] = pct_err(pr[i], act)
+        gp = GaussianProcessRegressor(kernel=kern, normalize_y=True, alpha=1e-6)
+        gp.fit(early_t.reshape(-1, 1), L[i, eidx])
+        err["GP"][i] = pct_err(np.exp(gp.predict(late_t.reshape(-1, 1))), act)
+        other = np.where(exp != exp[i])[0]
+        err["regime(dose), cross-batch"][i] = pct_err(
+            anchor[i] * foldL[other[dose[other] == dose[i]]].mean(0), act)
+    hz = pd.DataFrame([{"model": m, "target_loop": int(GRID[lidx[j]]),
+                        "median_APE": float(np.nanmedian(err[m][:, j]))}
+                       for m in models for j in range(len(lidx))])
+    hz.to_csv(out / "retina_horizon_curve.csv", index=False)
+    piv = hz.pivot(index="model", columns="target_loop", values="median_APE")
+    ck.check("retina horizon regime(dose) loop 84", piv.loc["regime(dose)", 84], 2.4, 0.5)
+    ck.check("retina horizon regime(dose) loop 144", piv.loc["regime(dose)", 144], 5.3, 0.5)
+    ck.check("retina horizon cross-batch loop 144", piv.loc["regime(dose), cross-batch", 144], 5.9, 0.5)
+    return by_exp
+
 # ------------------------------------------------------------------ main
 def _run_step(n: int, out: Path, tol: float, full: bool):
     """Run one step in the CURRENT process and persist its checks (child mode)."""
     ck = Checker(tol)
     if n == 1:
         ds_sp = load_bundled("spheroid")
-        print(f"[1/10] spheroid morphology statistics   ({ds_sp})", flush=True)
+        print(f"[1/11] spheroid morphology statistics   ({ds_sp})", flush=True)
         step1_spheroid_stats(ds_sp, out, ck)
     elif n == 2:
-        print("[2/10] time-resolved drug sensitivity", flush=True)
+        print("[2/11] time-resolved drug sensitivity", flush=True)
         step2_sensitivity(load_bundled("spheroid"), out, ck)
     elif n == 3:
-        print("[3/10] leave-one-line-out regime transfer", flush=True)
+        print("[3/11] leave-one-line-out regime transfer", flush=True)
         step3_transfer(load_bundled("spheroid"), out, ck)
     elif n == 4:
-        print("[4/10] brain horizon scan (extrapolation failure)", flush=True)
+        print("[4/11] brain horizon scan (extrapolation failure)", flush=True)
         step4_horizon(out, ck)
     elif n == 5:
-        print("[5/10] brain early->late vs 6 baselines", flush=True)
+        print("[5/11] brain early->late vs 6 baselines", flush=True)
         step5_baselines(out, ck)
     elif n == 6:
-        print("[6/10] generative fidelity + counterfactual", flush=True)
+        print("[6/11] generative fidelity + counterfactual", flush=True)
         step6_generator(out, ck)
     elif n == 7:
-        print("[7/10] generative cross-line transfer", flush=True)
+        print("[7/11] generative cross-line transfer", flush=True)
         step7_generative_transfer(out, ck)
     elif n == 10:
-        print("[10/10] horizon error, band calibration, cross-site", flush=True)
+        print("[10/11] horizon error, band calibration, cross-site", flush=True)
         step10_horizon_robustness(out, ck)
-    elif n in (8, 9):
+    elif n in (8, 9, 11):
         if not RETINA_FILE.exists():
             print(f"[{n}/10] retina full CSV not present -- SKIPPED "
                   "(bundled mode; run reproduce_paper.py --full)", flush=True)
@@ -683,8 +794,13 @@ def _run_step(n: int, out: Path, tol: float, full: bool):
                                "note": "skipped: bundled mode"})
             ck.save(out / f"checks_step{n}.json")
             return 2
+        if n == 11:
+            print(f"[{n}/11] retina cross-batch + horizon", flush=True)
+            step11_retina_cross_batch(RETINA_FILE, out, ck)
+            ck.save(out / f"checks_step{n}.json")
+            return 0
         ds_re = _load_retina_full(RETINA_FILE)
-        print(f"[{n}/10] EXTERNAL retina validation       ({ds_re})", flush=True)
+        print(f"[{n}/11] EXTERNAL retina validation       ({ds_re})", flush=True)
         if n == 8:
             step8_retina_external(ds_re, out, ck)
         else:

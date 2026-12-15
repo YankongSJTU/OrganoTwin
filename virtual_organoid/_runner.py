@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RETINA_FILE = ROOT / "data_external" / "retina_Extended_Data_2.csv"
 STEPS = list(range(1, 8)) + [10]
-FULL_STEPS = [8, 9]
+FULL_STEPS = [8, 9, 11]
 
 
 def _spawn(n: int, out: Path, tol: float) -> bool:
@@ -83,7 +83,7 @@ def main(argv=None) -> int:
         print(f"{r['metric']:52s} {r['got']:8.2f} {r['expected']:9.2f} "
               f"{r['tol']:5.2f}  {'PASS' if r['pass'] else 'FAIL'}")
     if not run_full:
-        print("\n(steps 8-9 external retina validation skipped in bundled mode; "
+        print("\n(steps 8, 9, 11 external retina validation skipped in bundled mode; "
               "run reproduce_paper.py --full)")
     print(f"\nall figures + CSVs -> {out}/")
     print(f"RESULT: {'ALL CHECKS PASS' if all_pass else 'SOME CHECKS FAILED'}")

@@ -47,7 +47,9 @@ value** and prints a PASS/FAIL table (exit code 0 = all pass). Figures + CSVs
 land in `results_paper/`.
 
 ```bash
-organotwin-reproduce --full     # + external retina validation (auto-downloads 400 MB)
+organotwin-reproduce --full     # + external retina validation (steps 8, 9, 11;
+                                #   auto-downloads 400 MB): forecast, dose axis,
+                                #   leave-one-experiment-out cross-batch + horizon
 ```
 
 Each step runs in its own subprocess (native-library isolation on Windows;
