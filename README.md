@@ -16,8 +16,10 @@ Core abstraction:
 
 Validated on public data from three organoid/spheroid systems (+ a 2D scratch
 prototype): 3D tumor spheroids ± doxorubicin (n=90), longitudinally tracked brain
-organoids (n=64), retinal organoids under 4 morphogen doses (n=699, external
-validation with the method unchanged).
+organoids (n=64), retinal organoids under 4 morphogen doses (n=699 from 8 independent
+experiments; external validation with the method unchanged, including
+leave-one-experiment-out transfer to entirely unseen batches at 4.9% vs 7.0%
+for cross-batch kNN).
 
 ---
 
