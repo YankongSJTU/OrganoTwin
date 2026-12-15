@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RETINA_FILE = ROOT / "data_external" / "retina_Extended_Data_2.csv"
-STEPS = list(range(1, 8))
+STEPS = list(range(1, 8)) + [10]
 FULL_STEPS = [8, 9]
 
 

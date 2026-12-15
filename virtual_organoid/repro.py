@@ -567,35 +567,116 @@ def _interp_plot(ds, dose, d, t):
     return _interp_effect(d, nz, dose.effect_.loc[nz, t].values.astype(float))
 
 
+# ----------------------------------------------------------------------------
+# step 10 -- horizon-resolved error, predictive-band calibration, imaging-site
+# robustness on the brain cohort (paper Fig. 3, E and F; fig. S5B)
+# ----------------------------------------------------------------------------
+def step10_horizon_robustness(out: Path, ck: Checker):
+    from virtual_organoid.regime import baselines_table
+    from .dataset import _BUNDLED_DIR
+    df = pd.read_csv(_BUNDLED_DIR / "brain_dataset_overview.csv")
+    df["size_mm2"] = df["org_size_mikrometer2"] / 1e6
+    g = (df.groupby(["org_id", "Clone", "Day"], as_index=False)["size_mm2"].mean())
+    wide = g.pivot_table(index="org_id", columns="Day", values="size_mm2")
+    groups = g.drop_duplicates("org_id").set_index("org_id")["Clone"]
+    late = list(LATE_BRAIN)
+
+    # (a) per-target-day error: run the 7-model LOO protocol once per target day
+    rows = []
+    for d in late:
+        res, _ = baselines_table(wide, groups, ANCHOR_BRAIN, EARLY_BRAIN, [d])
+        for m in res.columns:
+            rows.append({"model": m, "target_day": d, "median_APE": float(np.nanmedian(res[m]))})
+    tab = pd.DataFrame(rows)
+    tab.to_csv(out / "brain_horizon_curve.csv", index=False)
+    piv = tab.pivot(index="model", columns="target_day", values="median_APE")
+    for m, d, exp in [("regime(group)", 16, 4.0), ("regime(group)", 30, 10.0),
+                      ("logistic", 30, 65.1), ("GP", 30, 72.4), ("kNN-traj", 30, 9.2)]:
+        ck.check(f"horizon error {m} d{d}", piv.loc[m, d], exp, 1.0)
+
+    # (b) regime model 10-90% predictive band from LOO peer fold quantiles
+    fold = wide[late].div(wide[ANCHOR_BRAIN], axis=0)
+    ids = wide.index
+    inside = np.full((len(ids), len(late)), np.nan)
+    for i, oid in enumerate(ids):
+        same = [o for o in ids if o != oid and groups[o] == groups[oid]]
+        anchor = wide.loc[oid, ANCHOR_BRAIN]
+        f = fold.loc[same].values
+        lo, hi = anchor * np.percentile(f, 10, axis=0), anchor * np.percentile(f, 90, axis=0)
+        act = wide.loc[oid, late].values.astype(float)
+        inside[i] = (act >= lo) & (act <= hi)
+    cov = pd.DataFrame({"target_day": late, "coverage_pct": np.nanmean(inside, axis=0) * 100})
+    cov.to_csv(out / "brain_horizon_coverage.csv", index=False)
+    ck.check("band coverage d16 (nominal 80)", cov.coverage_pct.iloc[0], 71.9, 1.0)
+    ck.check("band coverage d30 (nominal 80)", cov.coverage_pct.iloc[-1], 71.9, 1.0)
+
+    # (c) cross-site: template+anchor from one imaging lab, scored on the other
+    labs = ["LabA", "LabB"]
+    W = {L: df[df.Imaging == L].pivot_table(index="org_id", columns="Day", values="size_mm2")
+         for L in labs}
+    ids = sorted(set(W["LabA"].dropna().index) & set(W["LabB"].dropna().index))
+
+    def loo_err(Wt, Wa, Wg):
+        """pooled median absolute percentage error over all organoid x target-day
+        pairs (the statistic reported in the paper and Fig. 3F)"""
+        fl = Wt[late].div(Wt[ANCHOR_BRAIN], axis=0)
+        errs = []
+        for oid in ids:
+            same = [o for o in ids if o != oid and groups[o] == groups[oid]]
+            pred = Wa.loc[oid, ANCHOR_BRAIN] * fl.loc[same].mean(axis=0).values
+            act = Wg.loc[oid, late].values.astype(float)
+            errs.append(np.abs(pred - act) / act * 100)
+        return float(np.nanmedian(np.array(errs)))
+
+    cs = {"A->A within": loo_err(W["LabA"], W["LabA"], W["LabA"]),
+          "B->B within": loo_err(W["LabB"], W["LabB"], W["LabB"]),
+          "A->B cross": loo_err(W["LabA"], W["LabA"], W["LabB"]),
+          "B->A cross": loo_err(W["LabB"], W["LabB"], W["LabA"])}
+    a = W["LabA"].loc[ids, late].values; b = W["LabB"].loc[ids, late].values
+    floor = float(np.nanmedian(np.abs(a - b) / np.nanmean(np.stack([a, b]), axis=0) * 100))
+    pd.DataFrame([{"setting": k, "median_APE": v} for k, v in cs.items()]
+                 + [{"setting": "site-to-site measurement difference", "median_APE": floor}]
+                 ).to_csv(out / "brain_cross_site.csv", index=False)
+    ck.check("cross-site A->B", cs["A->B cross"], 9.4, 0.5)
+    ck.check("cross-site B->A", cs["B->A cross"], 8.1, 0.5)
+    ck.check("within-site A->A", cs["A->A within"], 7.6, 0.5)
+    ck.check("within-site B->B", cs["B->B within"], 6.9, 0.5)
+    ck.check("site-to-site measurement noise floor", floor, 6.7, 0.6)
+    return tab
+
+
 # ------------------------------------------------------------------ main
 def _run_step(n: int, out: Path, tol: float, full: bool):
     """Run one step in the CURRENT process and persist its checks (child mode)."""
     ck = Checker(tol)
     if n == 1:
         ds_sp = load_bundled("spheroid")
-        print(f"[1/9] spheroid morphology statistics   ({ds_sp})", flush=True)
+        print(f"[1/10] spheroid morphology statistics   ({ds_sp})", flush=True)
         step1_spheroid_stats(ds_sp, out, ck)
     elif n == 2:
-        print("[2/9] time-resolved drug sensitivity", flush=True)
+        print("[2/10] time-resolved drug sensitivity", flush=True)
         step2_sensitivity(load_bundled("spheroid"), out, ck)
     elif n == 3:
-        print("[3/9] leave-one-line-out regime transfer", flush=True)
+        print("[3/10] leave-one-line-out regime transfer", flush=True)
         step3_transfer(load_bundled("spheroid"), out, ck)
     elif n == 4:
-        print("[4/9] brain horizon scan (extrapolation failure)", flush=True)
+        print("[4/10] brain horizon scan (extrapolation failure)", flush=True)
         step4_horizon(out, ck)
     elif n == 5:
-        print("[5/9] brain early->late vs 6 baselines", flush=True)
+        print("[5/10] brain early->late vs 6 baselines", flush=True)
         step5_baselines(out, ck)
     elif n == 6:
-        print("[6/9] generative fidelity + counterfactual", flush=True)
+        print("[6/10] generative fidelity + counterfactual", flush=True)
         step6_generator(out, ck)
     elif n == 7:
-        print("[7/9] generative cross-line transfer", flush=True)
+        print("[7/10] generative cross-line transfer", flush=True)
         step7_generative_transfer(out, ck)
+    elif n == 10:
+        print("[10/10] horizon error, band calibration, cross-site", flush=True)
+        step10_horizon_robustness(out, ck)
     elif n in (8, 9):
         if not RETINA_FILE.exists():
-            print(f"[{n}/9] retina full CSV not present -- SKIPPED "
+            print(f"[{n}/10] retina full CSV not present -- SKIPPED "
                   "(bundled mode; run reproduce_paper.py --full)", flush=True)
             ck.results.append({"metric": f"step{n} (external retina)", "got": 0.0,
                                "expected": 1.0, "tol": 1.0, "pass": True,
@@ -603,7 +684,7 @@ def _run_step(n: int, out: Path, tol: float, full: bool):
             ck.save(out / f"checks_step{n}.json")
             return 2
         ds_re = _load_retina_full(RETINA_FILE)
-        print(f"[{n}/9] EXTERNAL retina validation       ({ds_re})", flush=True)
+        print(f"[{n}/10] EXTERNAL retina validation       ({ds_re})", flush=True)
         if n == 8:
             step8_retina_external(ds_re, out, ck)
         else:

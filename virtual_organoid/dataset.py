@@ -134,8 +134,12 @@ class OrganoidDataset:
         self.df[self.time_col] = pd.to_numeric(self.df[self.time_col], errors="coerce")
 
         reserved = {self.id_col, self.condition_col, self.treatment_col, self.time_col}
+        # numeric metadata (a numeric dose/concentration column that duplicates the
+        # treatment label) is not a morphological feature
+        _meta_like = re.compile(r"^(dose|conc|concentration|conc_?nM|dose_?nM)", re.I)
         num_cols = [c for c in df.columns if c not in reserved
-                    and pd.api.types.is_numeric_dtype(df[c])]
+                    and pd.api.types.is_numeric_dtype(df[c])
+                    and not _meta_like.match(str(c))]
         self.features = list(num_cols)
         if feature_config:
             self.feature_types = {f: feature_config.get(f, classify_feature(f))
@@ -402,7 +406,7 @@ def load_bundled(name: str, **kwargs) -> OrganoidDataset:
                                **kwargs)
     if name == "retina_demo":
         df = pd.read_csv(_BUNDLED_DIR / "retina_subset_demo.csv")
-        return OrganoidDataset(df, feature_config={"area_px": "size", "dose_nM": "shape"},
+        return OrganoidDataset(df, feature_config={"area_px": "size"},
                                name="retina_demo_bundled", **kwargs)
     raise ValueError(f"unknown bundled dataset '{name}'; "
                      f"choose from 'spheroid', 'brain', 'retina_demo'")

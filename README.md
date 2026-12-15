@@ -38,12 +38,13 @@ pip install -e .
 organotwin-reproduce            # or: python reproduce_paper.py
 ```
 
-Runs 7 analysis steps on the ~170 KB of bundled data (spheroid statistics,
+Runs 8 analysis steps on the ~170 KB of bundled data (spheroid statistics,
 time-resolved pharmacodynamics, leave-one-line-out transfer, brain horizon scan,
 regime-vs-ML baselines, generative fidelity + counterfactuals, generative
-cross-line transfer), **compares every metric against the published value** and
-prints a PASS/FAIL table (exit code 0 = all pass). Figures + CSVs land in
-`results_paper/`.
+cross-line transfer, and horizon-resolved error / predictive-band calibration /
+cross-imaging-site robustness), **compares every metric against the published
+value** and prints a PASS/FAIL table (exit code 0 = all pass). Figures + CSVs
+land in `results_paper/`.
 
 ```bash
 organotwin-reproduce --full     # + external retina validation (auto-downloads 400 MB)
@@ -71,6 +72,7 @@ Input contract (one row = one organoid at one timepoint):
 | `organoid_id` | unique per physical organoid | org_id, sample, MaskName, ... |
 | `condition` | cell line / clone | Clone, cell_line, model, ... (optional → `sample`) |
 | `treatment` | drug label or dose | dose, drug, ... (optional → `culture`) |
+| numeric dose columns (e.g. `dose_nM`) | metadata, never a feature | — |
 | `time` | hours / days / loop | time_h, Day, loop, ... |
 | features | numeric, rest of the table | size-like → log space, shape-like → additive |
 
