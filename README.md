@@ -21,6 +21,19 @@ experiments; external validation with the method unchanged, including
 leave-one-experiment-out transfer to entirely unseen batches at 4.9% vs 7.0%
 for cross-batch kNN).
 
+> **Manuscript:** *OrganoTwin: Interpretable digital twins forecast organoid
+> responses to perturbation and design experiments in silico* (Yan Kong and
+> Hui Lu; submitted to *Research*, 2026). This repository is the code and
+> software availability for that paper: the package, the analysis scripts
+> behind every figure, and the per-figure source-data tables.
+
+| what you want | where |
+|---|---|
+| analyze **your own** feature table → HTML report (fig. S6) | **[docs/report_tool_guide.md](docs/report_tool_guide.md)** · [example report](docs/example_report.html) |
+| re-run the paper's numbers, pass/fail vs published values | `organotwin-reproduce` ([reviewer mode](#1--reviewer-mode--reproduce-the-paper-bundled-data-no-downloads)) |
+| the per-figure source-data CSVs | [`source_data/`](source_data/) |
+| the script behind a given figure | [`scripts/analysis/`](scripts/analysis/) |
+
 ---
 
 ## Two one-command entry points
@@ -68,6 +81,20 @@ Auto-detects your schema, runs QC, fits the models your design supports, and
 writes a **self-contained `report.html`** (QC findings, trajectories, regime
 transfer, dose-response + EC50/Emax, mid-experiment forecast bands) plus
 `qc_report.csv` and `group_sizes.csv`.
+
+Try it on the bundled example first — this reproduces the report shown in
+fig. S6 of the paper exactly:
+
+```bash
+organotwin-report --input data_bundled/spheroid3d_long_format.csv --output report_dir
+```
+
+The full user guide — input contract, what each report section means, every QC
+code and what to do about it, CLI options, Python API, troubleshooting — is
+**[docs/report_tool_guide.md](docs/report_tool_guide.md)**; a rendered example
+is [docs/example_report.html](docs/example_report.html).
+
+[![Example report](docs/report_screenshot.png)](docs/example_report.html)
 
 Input contract (one row = one organoid at one timepoint):
 
@@ -151,10 +178,16 @@ OrganoTwin/
 │   ├── report_builder.py     # self-contained HTML report (biologist mode)
 │   ├── repro.py              # paper-reproduction steps (child processes)
 │   └── _runner.py            # light orchestrator (no scientific imports)
-├── data_bundled/             # ~170 KB of CC-BY-4.0 data (see its README)
+├── data_bundled/             # ~170 KB of CC-BY-4.0 data (see its README), incl.
+│   └── spheroid3d_long_format.csv   # CLI-ready example input (reproduces fig. S6)
+├── source_data/              # per-figure source-data CSVs (+ README index)
 ├── scripts/
 │   ├── download_external_data.py   # Zenodo/figshare: retina 400MB, brain 974MB, ...
-│   └── legacy_research/            # the 21 original exploratory scripts (archive)
+│   └── analysis/                   # the scripts behind every figure (see its README)
+├── docs/
+│   ├── report_tool_guide.md        # user guide for organotwin-report
+│   ├── example_report.html         # the fig. S6 report itself
+│   └── report_screenshot.png
 └── tests/                    # 23 unit tests incl. paper-number regression guards
 ```
 
@@ -166,8 +199,9 @@ All bundled/external data are CC-BY-4.0 — cite the original producers:
 - Retinal organoids: Afting et al., *PLoS Biol* 2026 (Zenodo 18198347)
 - Scratch prototype: figshare 32347062
 
-Framework preprint: see the manuscript under development; the method re-runs
-unchanged on the independent retinal cohort as its external validation.
+Code: MIT license ([LICENSE](LICENSE)). If you use OrganoTwin, please cite the
+manuscript above; a Zenodo archive with a persistent DOI will be minted at
+acceptance.
 
 ## Tests
 
