@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""【一键入口 1 · 审稿人模式】Reproduce the paper's core figures & numbers.
+"""Entry point 1 - reviewer mode. Reproduce the paper's core figures & numbers.
 
     python reproduce_paper.py            # bundled data only (< 2 MB, ~2 min)
     python reproduce_paper.py --full     # + external retina validation (400MB download)

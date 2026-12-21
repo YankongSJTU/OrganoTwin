@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""【一键入口 2 · 生物学家模式】Analyze your own feature CSV.
+"""Entry point 2 - biologist mode. Analyze your own feature CSV.
 
     python run_analysis.py --input my_features.csv --output report_dir
 

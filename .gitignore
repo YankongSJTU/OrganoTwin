@@ -8,3 +8,4 @@ data_external/
 results_paper/
 *.tiff
 .ipynb_checkpoints/
+results/

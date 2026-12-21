@@ -53,7 +53,11 @@ def test_group_template_forecast_brain():
     assert pred.shape[0] == wide.shape[0]
     assert np.allclose(pred.index, wide.index)
     actual = wide[late]
-    mape = np.mean(np.abs(pred.values - actual.values) / actual.values, axis=1) * 100
+    ape = np.abs(pred.values - actual.values) / actual.values * 100
+    # per-organoid median APE over the target days -> the statistic reported in the paper
+    assert np.isclose(np.median(np.median(ape, axis=1)), 6.9, atol=.6)
+    # per-organoid mean APE (MAPE) over the target days, kept as a second guard
+    mape = np.mean(ape, axis=1)
     assert np.isclose(np.median(mape), 7.6, atol=.6)
 
 

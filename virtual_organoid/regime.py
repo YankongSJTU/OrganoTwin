@@ -15,9 +15,11 @@ Primary use cases (each reproduces a paper result, see reproduce_paper.py):
    spheroid data (96 h: 8.7% vs 23.7% MAPE for a drug-ignorant null).
 2. ``group_template_forecast`` -- longitudinal early->late forecasting: an
    anchor measurement scaled by the same-group relative-growth template
-   (brain organoids, day 12 -> days 16-30: 7.6% vs 36.0% for logistic).
-   ``baselines_table`` adds the persistence / logistic / kNN / RF / GP
-   comparators for the same task.
+   (brain organoids, day 12 -> days 16-30: 6.9% vs 39.7% for logistic, where
+   the error is each organoid's median APE over the target days and then the
+   median across organoids; the per-organoid mean APE gives 7.6% for the same
+   forecasts).  ``baselines_table`` adds the persistence / logistic / kNN / RF
+   / GP comparators for the same task.
 """
 from __future__ import annotations
 

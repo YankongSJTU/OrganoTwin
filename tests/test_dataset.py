@@ -54,6 +54,13 @@ def test_qc_clean_data_no_stepjump():
     ds = OrganoidDataset(_long_df())
     codes = {i.code for i in ds.qc(recompute=True).items}
     assert "W002-artifact" not in codes
+    # the same organoid at several timepoints is NOT a duplicate observation key
+    assert "W004-duplicates" not in codes
+    # ... whereas a genuinely repeated (organoid, treatment, time) row is
+    df = pd.concat([_long_df(), _long_df().iloc[[0, 1]]], ignore_index=True)
+    rep = OrganoidDataset(df).qc(recompute=True)
+    assert [i.message for i in rep.items if i.code == "W004-duplicates"] == \
+        ["2 duplicate (id, treatment, time) rows"]
 
 
 def test_qc_power_warning_on_small_groups():

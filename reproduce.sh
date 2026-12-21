@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # One-click paper reproduction (bundled data -> PASS/FAIL table).
-# Usage:   ./reproduce.sh            (7 bundled-data steps)
+# Usage:   ./reproduce.sh            (8 bundled-data steps)
 #          ./reproduce.sh --full     (+ external retina validation, 400 MB download)
 set -euo pipefail
 cd "$(dirname "$0")"

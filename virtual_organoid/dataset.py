@@ -217,8 +217,8 @@ class OrganoidDataset:
         df, idc, cc, tc, tm = (self.df, self.id_col, self.condition_col,
                                self.treatment_col, self.time_col)
 
-        # duplicates of the observation key
-        dup = df.duplicated(subset=[idc, tc, self.treatment_col]).sum()
+        # duplicates of the observation key (organoid, treatment, time)
+        dup = df.duplicated(subset=[idc, tc, tm]).sum()
         if dup:
             rep.add("warning", "W004-duplicates", f"{dup} duplicate (id, treatment, time) rows",
                     "aggregate or drop them before modelling")
