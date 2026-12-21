@@ -1,0 +1,1561 @@
+held-out dose,model,mape,org_idx
+1 nM,Hill(unseen dose),19.362243309660016,25
+1 nM,Hill(unseen dose),16.46322261755669,26
+1 nM,Hill(unseen dose),18.5888344548098,27
+1 nM,Hill(unseen dose),15.682778348914027,28
+1 nM,Hill(unseen dose),19.042747013143785,29
+1 nM,Hill(unseen dose),14.842026870586283,30
+1 nM,Hill(unseen dose),15.714993410054198,31
+1 nM,Hill(unseen dose),13.301159117991235,32
+1 nM,Hill(unseen dose),16.47531323079521,33
+1 nM,Hill(unseen dose),16.199179672380463,34
+1 nM,Hill(unseen dose),19.47019875119557,35
+1 nM,Hill(unseen dose),13.64118198302979,36
+1 nM,Hill(unseen dose),8.349551240895703,37
+1 nM,Hill(unseen dose),16.06589966354168,38
+1 nM,Hill(unseen dose),10.864117520963395,39
+1 nM,Hill(unseen dose),14.2809189753294,40
+1 nM,Hill(unseen dose),17.059354538770304,41
+1 nM,Hill(unseen dose),9.62214138914752,42
+1 nM,Hill(unseen dose),15.855837860868624,43
+1 nM,Hill(unseen dose),15.797972596749855,44
+1 nM,Hill(unseen dose),14.592524870522928,45
+1 nM,Hill(unseen dose),16.020227704386862,46
+1 nM,Hill(unseen dose),17.921151295097594,47
+1 nM,Hill(unseen dose),17.430076440368218,48
+1 nM,Hill(unseen dose),16.865793028223404,49
+1 nM,Hill(unseen dose),14.688121295641544,50
+1 nM,Hill(unseen dose),16.722399380402525,51
+1 nM,Hill(unseen dose),12.071281391819896,52
+1 nM,Hill(unseen dose),18.865522792122196,53
+1 nM,Hill(unseen dose),16.55008637400204,54
+1 nM,Hill(unseen dose),15.196328639906302,183
+1 nM,Hill(unseen dose),12.413136855183446,184
+1 nM,Hill(unseen dose),11.279277005819372,185
+1 nM,Hill(unseen dose),8.82431255936783,186
+1 nM,Hill(unseen dose),15.27370080595835,187
+1 nM,Hill(unseen dose),14.1014613348064,188
+1 nM,Hill(unseen dose),7.731165748818121,189
+1 nM,Hill(unseen dose),11.532287413074169,190
+1 nM,Hill(unseen dose),9.699155378228975,191
+1 nM,Hill(unseen dose),14.008492466091804,192
+1 nM,Hill(unseen dose),8.53860185707228,193
+1 nM,Hill(unseen dose),15.647461042612859,194
+1 nM,Hill(unseen dose),0.745652052035189,195
+1 nM,Hill(unseen dose),4.905572024899067,196
+1 nM,Hill(unseen dose),11.159477080635325,197
+1 nM,Hill(unseen dose),15.527061530897404,198
+1 nM,Hill(unseen dose),15.743775909671784,199
+1 nM,Hill(unseen dose),9.703028916970236,200
+1 nM,Hill(unseen dose),14.593903304036271,201
+1 nM,Hill(unseen dose),18.971867960904593,202
+1 nM,Hill(unseen dose),14.515973355544043,203
+1 nM,Hill(unseen dose),7.700936648716847,325
+1 nM,Hill(unseen dose),4.517395418598954,326
+1 nM,Hill(unseen dose),17.373335702844717,327
+1 nM,Hill(unseen dose),4.098255949459481,328
+1 nM,Hill(unseen dose),6.028669745338927,329
+1 nM,Hill(unseen dose),10.378594357872029,330
+1 nM,Hill(unseen dose),16.41159450902872,331
+1 nM,Hill(unseen dose),8.160293477376351,332
+1 nM,Hill(unseen dose),16.709792900585875,333
+1 nM,Hill(unseen dose),15.98163524697499,334
+1 nM,Hill(unseen dose),7.478733486798156,335
+1 nM,Hill(unseen dose),1.537261445580355,336
+1 nM,Hill(unseen dose),11.808898733337065,337
+1 nM,Hill(unseen dose),5.277785801813999,338
+1 nM,Hill(unseen dose),3.9834874916792273,339
+1 nM,Hill(unseen dose),7.571850294354654,340
+1 nM,Hill(unseen dose),9.00002328854748,341
+1 nM,Hill(unseen dose),2.96348996433624,342
+1 nM,Hill(unseen dose),12.579185948101115,343
+1 nM,Hill(unseen dose),6.722875591085412,344
+1 nM,Hill(unseen dose),19.04451346499115,345
+1 nM,Hill(unseen dose),2.3548380222220695,346
+1 nM,Hill(unseen dose),10.885094592571285,347
+1 nM,Hill(unseen dose),3.8310326293262684,348
+1 nM,Hill(unseen dose),43.343270773316014,349
+1 nM,Hill(unseen dose),16.086777350571303,350
+1 nM,Hill(unseen dose),5.1238137199140885,351
+1 nM,Hill(unseen dose),11.338520949295523,352
+1 nM,Hill(unseen dose),7.103698150597613,353
+1 nM,Hill(unseen dose),36.93098222188843,354
+1 nM,Hill(unseen dose),0.403011825885238,355
+1 nM,Hill(unseen dose),8.748226582700426,356
+1 nM,Hill(unseen dose),18.03394892350639,357
+1 nM,Hill(unseen dose),7.309841660532721,358
+1 nM,Hill(unseen dose),3.1558636676074405,359
+1 nM,Hill(unseen dose),15.33789359789138,360
+1 nM,Hill(unseen dose),5.869269352226157,361
+1 nM,Hill(unseen dose),4.734926648731088,362
+1 nM,Hill(unseen dose),6.638112391709994,363
+1 nM,Hill(unseen dose),9.752431042141469,364
+1 nM,Hill(unseen dose),3.4861471908671837,365
+1 nM,Hill(unseen dose),2.6393994769874993,366
+1 nM,Hill(unseen dose),7.700126115530736,367
+1 nM,Hill(unseen dose),3.0970484422459768,368
+1 nM,Hill(unseen dose),6.124716268408569,570
+1 nM,Hill(unseen dose),7.691572446500411,571
+1 nM,Hill(unseen dose),19.424078189122568,572
+1 nM,Hill(unseen dose),9.76076188844167,573
+1 nM,Hill(unseen dose),5.762292902544829,574
+1 nM,Hill(unseen dose),13.075204094482665,575
+1 nM,Hill(unseen dose),4.260130429991165,576
+1 nM,Hill(unseen dose),6.748103706002778,577
+1 nM,Hill(unseen dose),25.25559273111373,578
+1 nM,Hill(unseen dose),8.160857893945895,579
+1 nM,Hill(unseen dose),14.365572103536334,580
+1 nM,Hill(unseen dose),4.1385470548827845,581
+1 nM,Hill(unseen dose),6.199574066241495,582
+1 nM,Hill(unseen dose),5.486798571800067,583
+1 nM,Hill(unseen dose),18.38112784703949,584
+1 nM,Hill(unseen dose),20.221764499111018,585
+1 nM,Hill(unseen dose),7.210334669950745,586
+1 nM,Hill(unseen dose),16.636561002975427,587
+1 nM,Hill(unseen dose),8.546287032814258,588
+1 nM,Hill(unseen dose),9.136936369017395,589
+1 nM,Hill(unseen dose),6.345537201723219,590
+1 nM,Hill(unseen dose),13.871575735708863,591
+1 nM,Hill(unseen dose),13.978613090259785,636
+1 nM,Hill(unseen dose),3.774206129478718,637
+1 nM,Hill(unseen dose),12.398626437943205,638
+1 nM,Hill(unseen dose),26.427146163729887,639
+1 nM,Hill(unseen dose),3.1062678374615516,640
+1 nM,Hill(unseen dose),8.783790920434361,641
+1 nM,Hill(unseen dose),35.73806600570548,642
+1 nM,Hill(unseen dose),15.056370113204864,643
+1 nM,Hill(unseen dose),38.5740130068817,644
+1 nM,Hill(unseen dose),54.59024663062524,645
+1 nM,Hill(unseen dose),24.680533211790472,646
+1 nM,Hill(unseen dose),14.728412231254406,647
+1 nM,Hill(unseen dose),46.76316413285872,648
+1 nM,Hill(unseen dose),4.1174956326657695,649
+1 nM,Hill(unseen dose),3.0473509387834863,650
+1 nM,Hill(unseen dose),3.2671793200958503,651
+1 nM,Hill(unseen dose),11.289997114456742,652
+1 nM,Hill(unseen dose),6.563668827701384,653
+1 nM,Hill(unseen dose),7.059407977421314,654
+1 nM,log-dose interp (saturating),9.03210880609612,25
+1 nM,log-dose interp (saturating),5.764283318986366,26
+1 nM,log-dose interp (saturating),8.160563624607658,27
+1 nM,log-dose interp (saturating),4.527382534724138,28
+1 nM,log-dose interp (saturating),8.541385644977261,29
+1 nM,log-dose interp (saturating),3.937581208110203,30
+1 nM,log-dose interp (saturating),4.986822308223409,31
+1 nM,log-dose interp (saturating),3.0092382445345387,32
+1 nM,log-dose interp (saturating),5.564042107471432,33
+1 nM,log-dose interp (saturating),5.465044773991727,34
+1 nM,log-dose interp (saturating),9.153097554916814,35
+1 nM,log-dose interp (saturating),2.5809867276325935,36
+1 nM,log-dose interp (saturating),3.397806452975727,37
+1 nM,log-dose interp (saturating),5.316339090154642,38
+1 nM,log-dose interp (saturating),1.3435959677749454,39
+1 nM,log-dose interp (saturating),3.386148138794605,40
+1 nM,log-dose interp (saturating),6.439311908641142,41
+1 nM,log-dose interp (saturating),1.8296545699804865,42
+1 nM,log-dose interp (saturating),5.076727762059139,43
+1 nM,log-dose interp (saturating),4.501280008671926,44
+1 nM,log-dose interp (saturating),4.740022227358372,45
+1 nM,log-dose interp (saturating),5.262557530385756,46
+1 nM,log-dose interp (saturating),7.408037203214951,47
+1 nM,log-dose interp (saturating),7.235672875961721,48
+1 nM,log-dose interp (saturating),6.217183113959815,49
+1 nM,log-dose interp (saturating),3.7595644937802803,50
+1 nM,log-dose interp (saturating),6.053467020645628,51
+1 nM,log-dose interp (saturating),1.2806809281946467,52
+1 nM,log-dose interp (saturating),8.474774249494942,53
+1 nM,log-dose interp (saturating),5.859121520373353,54
+1 nM,log-dose interp (saturating),4.33466440121844,183
+1 nM,log-dose interp (saturating),2.086130650565298,184
+1 nM,log-dose interp (saturating),1.9148961123699528,185
+1 nM,log-dose interp (saturating),2.1424666575961835,186
+1 nM,log-dose interp (saturating),4.070794414416006,187
+1 nM,log-dose interp (saturating),28.159335873875456,188
+1 nM,log-dose interp (saturating),2.851482314253006,189
+1 nM,log-dose interp (saturating),0.8354408502019923,190
+1 nM,log-dose interp (saturating),2.940066935003036,191
+1 nM,log-dose interp (saturating),2.8610988160738273,192
+1 nM,log-dose interp (saturating),10.892307408095217,193
+1 nM,log-dose interp (saturating),4.843424470710368,194
+1 nM,log-dose interp (saturating),12.011960033930013,195
+1 nM,log-dose interp (saturating),6.637197651191401,196
+1 nM,log-dose interp (saturating),1.6732427089976403,197
+1 nM,log-dose interp (saturating),4.272868475603784,198
+1 nM,log-dose interp (saturating),4.642107838267206,199
+1 nM,log-dose interp (saturating),1.8662452348535832,200
+1 nM,log-dose interp (saturating),4.374602035589816,201
+1 nM,log-dose interp (saturating),34.22244231793944,202
+1 nM,log-dose interp (saturating),4.307900321093869,203
+1 nM,log-dose interp (saturating),21.502612920563564,325
+1 nM,log-dose interp (saturating),6.5563914432010595,326
+1 nM,log-dose interp (saturating),6.752014554726355,327
+1 nM,log-dose interp (saturating),8.642063723695012,328
+1 nM,log-dose interp (saturating),19.62054854798223,329
+1 nM,log-dose interp (saturating),4.003087490532688,330
+1 nM,log-dose interp (saturating),31.32947368209858,331
+1 nM,log-dose interp (saturating),2.0293795196317825,332
+1 nM,log-dose interp (saturating),6.0452053442393,333
+1 nM,log-dose interp (saturating),5.337085506429124,334
+1 nM,log-dose interp (saturating),4.010248896061674,335
+1 nM,log-dose interp (saturating),9.38891613419631,336
+1 nM,log-dose interp (saturating),1.0881304003004375,337
+1 nM,log-dose interp (saturating),8.941098142238019,338
+1 nM,log-dose interp (saturating),7.834243092517005,339
+1 nM,log-dose interp (saturating),3.4704360124792326,340
+1 nM,log-dose interp (saturating),2.4920706787524938,341
+1 nM,log-dose interp (saturating),13.1133663537009,342
+1 nM,log-dose interp (saturating),1.983295174106283,343
+1 nM,log-dose interp (saturating),5.230921076463638,344
+1 nM,log-dose interp (saturating),8.67199854223329,345
+1 nM,log-dose interp (saturating),15.437529767188662,346
+1 nM,log-dose interp (saturating),1.2448968551082376,347
+1 nM,log-dose interp (saturating),15.337780287004337,348
+1 nM,log-dose interp (saturating),61.71764000270573,349
+1 nM,log-dose interp (saturating),31.12455935100018,350
+1 nM,log-dose interp (saturating),17.83770931212147,351
+1 nM,log-dose interp (saturating),1.6522489139164556,352
+1 nM,log-dose interp (saturating),3.1908069284385414,353
+1 nM,log-dose interp (saturating),54.50354487023523,354
+1 nM,log-dose interp (saturating),13.03185866349293,355
+1 nM,log-dose interp (saturating),2.9270520633706134,356
+1 nM,log-dose interp (saturating),33.16480193167193,357
+1 nM,log-dose interp (saturating),4.795326447849972,358
+1 nM,log-dose interp (saturating),10.100252386088844,359
+1 nM,log-dose interp (saturating),6.5859088434638,360
+1 nM,log-dose interp (saturating),4.31146288306258,361
+1 nM,log-dose interp (saturating),6.465252969601415,362
+1 nM,log-dose interp (saturating),15.122796389806725,363
+1 nM,log-dose interp (saturating),1.9439902881971975,364
+1 nM,log-dose interp (saturating),8.012380988139196,365
+1 nM,log-dose interp (saturating),8.57664396832586,366
+1 nM,log-dose interp (saturating),4.124545220804723,367
+1 nM,log-dose interp (saturating),11.497620609646917,368
+1 nM,log-dose interp (saturating),18.534248085431777,570
+1 nM,log-dose interp (saturating),19.306324239751646,571
+1 nM,log-dose interp (saturating),9.106136441598089,572
+1 nM,log-dose interp (saturating),23.066442421356566,573
+1 nM,log-dose interp (saturating),6.895465102218044,574
+1 nM,log-dose interp (saturating),5.793488862945001,575
+1 nM,log-dose interp (saturating),15.347832381079069,576
+1 nM,log-dose interp (saturating),5.235156121971146,577
+1 nM,log-dose interp (saturating),40.564066831347,578
+1 nM,log-dose interp (saturating),20.552483940232463,579
+1 nM,log-dose interp (saturating),27.0717429559038,580
+1 nM,log-dose interp (saturating),12.90824251520924,581
+1 nM,log-dose interp (saturating),8.018652515812752,582
+1 nM,log-dose interp (saturating),4.89706268586258,583
+1 nM,log-dose interp (saturating),32.334068232160526,584
+1 nM,log-dose interp (saturating),10.005354821576978,585
+1 nM,log-dose interp (saturating),20.519104481663746,586
+1 nM,log-dose interp (saturating),5.864917774427717,587
+1 nM,log-dose interp (saturating),20.281328635953233,588
+1 nM,log-dose interp (saturating),8.36877880603423,589
+1 nM,log-dose interp (saturating),3.992481737708389,590
+1 nM,log-dose interp (saturating),5.625863907176718,591
+1 nM,log-dose interp (saturating),28.591180496484057,636
+1 nM,log-dose interp (saturating),11.763326729010203,637
+1 nM,log-dose interp (saturating),26.134264663273914,638
+1 nM,log-dose interp (saturating),42.675319832583476,639
+1 nM,log-dose interp (saturating),13.833806683107536,640
+1 nM,log-dose interp (saturating),22.604991138666954,641
+1 nM,log-dose interp (saturating),53.8322923734574,642
+1 nM,log-dose interp (saturating),29.801408212183077,643
+1 nM,log-dose interp (saturating),56.4928288346933,644
+1 nM,log-dose interp (saturating),74.41741813975919,645
+1 nM,log-dose interp (saturating),40.66551515750888,646
+1 nM,log-dose interp (saturating),29.486212402365652,647
+1 nM,log-dose interp (saturating),65.59367031727574,648
+1 nM,log-dose interp (saturating),16.85131721807889,649
+1 nM,log-dose interp (saturating),7.826430652075669,650
+1 nM,log-dose interp (saturating),10.40958997881718,651
+1 nM,log-dose interp (saturating),2.614025326093191,652
+1 nM,log-dose interp (saturating),4.6323458950516105,653
+1 nM,log-dose interp (saturating),6.459956193339654,654
+1 nM,nearest-dose template,19.3254304072749,25
+1 nM,nearest-dose template,16.425426368085144,26
+1 nM,nearest-dose template,18.5517928147727,27
+1 nM,nearest-dose template,15.627887413673564,28
+1 nM,nearest-dose template,18.993590206100407,29
+1 nM,nearest-dose template,14.803778084798061,30
+1 nM,nearest-dose template,15.5552107122998,31
+1 nM,nearest-dose template,13.261585985147272,32
+1 nM,nearest-dose template,16.359663204934723,33
+1 nM,nearest-dose template,16.161081924809753,34
+1 nM,nearest-dose template,19.433329964345795,35
+1 nM,nearest-dose template,13.60213211182948,36
+1 nM,nearest-dose template,8.124053827881461,37
+1 nM,nearest-dose template,16.02795873383196,38
+1 nM,nearest-dose template,10.578383275938169,39
+1 nM,nearest-dose template,14.161872333073877,40
+1 nM,nearest-dose template,17.022164406538533,41
+1 nM,nearest-dose template,9.117643476007267,42
+1 nM,nearest-dose template,15.817452466095025,43
+1 nM,nearest-dose template,15.509932224822293,44
+1 nM,nearest-dose template,14.380664730669695,45
+1 nM,nearest-dose template,15.981967631395843,46
+1 nM,nearest-dose template,17.883896040397975,47
+1 nM,nearest-dose template,17.392066064949717,48
+1 nM,nearest-dose template,16.8280165334385,49
+1 nM,nearest-dose template,14.649221846406613,50
+1 nM,nearest-dose template,16.68429951859182,51
+1 nM,nearest-dose template,12.03095920538905,52
+1 nM,nearest-dose template,18.828881755508693,53
+1 nM,nearest-dose template,16.511913359425893,54
+1 nM,nearest-dose template,15.15789737961474,183
+1 nM,nearest-dose template,12.246744489540644,184
+1 nM,nearest-dose template,11.23933558554413,185
+1 nM,nearest-dose template,8.168897706904325,186
+1 nM,nearest-dose template,15.081437274468733,187
+1 nM,nearest-dose template,14.490557197458049,188
+1 nM,nearest-dose template,7.326944523520307,189
+1 nM,nearest-dose template,11.355967604663835,190
+1 nM,nearest-dose template,9.65814996580817,191
+1 nM,nearest-dose template,13.96901467334812,192
+1 nM,nearest-dose template,7.83640183084226,193
+1 nM,nearest-dose template,15.609213964941498,194
+1 nM,nearest-dose template,0.8725090676132436,195
+1 nM,nearest-dose template,4.6687423502418355,196
+1 nM,nearest-dose template,11.118436408256946,197
+1 nM,nearest-dose template,15.367245817939546,198
+1 nM,nearest-dose template,15.584700541056474,199
+1 nM,nearest-dose template,9.661576345597817,200
+1 nM,nearest-dose template,14.379697582806905,201
+1 nM,nearest-dose template,19.02745322903779,202
+1 nM,nearest-dose template,14.477529267224643,203
+1 nM,nearest-dose template,7.7507121528439695,325
+1 nM,nearest-dose template,3.549405937764137,326
+1 nM,nearest-dose template,17.216643589535952,327
+1 nM,nearest-dose template,3.9067797016215184,328
+1 nM,nearest-dose template,6.078266715490615,329
+1 nM,nearest-dose template,10.009836498467203,330
+1 nM,nearest-dose template,16.465388921896405,331
+1 nM,nearest-dose template,7.976765876710049,332
+1 nM,nearest-dose template,16.67247432782811,333
+1 nM,nearest-dose template,15.773532701209813,334
+1 nM,nearest-dose template,7.436194885205041,335
+1 nM,nearest-dose template,1.5702790472322654,336
+1 nM,nearest-dose template,11.687457772033179,337
+1 nM,nearest-dose template,4.534616408895629,338
+1 nM,nearest-dose template,4.266176016052323,339
+1 nM,nearest-dose template,7.291903929127337,340
+1 nM,nearest-dose template,8.689078327111202,341
+1 nM,nearest-dose template,3.0249619975906423,342
+1 nM,nearest-dose template,12.362087396682423,343
+1 nM,nearest-dose template,6.679699523063393,344
+1 nM,nearest-dose template,19.007333981773446,345
+1 nM,nearest-dose template,3.321222386060066,346
+1 nM,nearest-dose template,10.685889016345499,347
+1 nM,nearest-dose template,4.971954637343524,348
+1 nM,nearest-dose template,43.41020475123535,349
+1 nM,nearest-dose template,16.24845264365887,350
+1 nM,nearest-dose template,5.562392488018136,351
+1 nM,nearest-dose template,11.298641437120406,352
+1 nM,nearest-dose template,6.931041161894427,353
+1 nM,nearest-dose template,36.99758281869403,354
+1 nM,nearest-dose template,0.4328990937554451,355
+1 nM,nearest-dose template,8.706180441762386,356
+1 nM,nearest-dose template,18.089162951592858,357
+1 nM,nearest-dose template,7.182244692844949,358
+1 nM,nearest-dose template,3.729969756243459,359
+1 nM,nearest-dose template,15.168540720355713,360
+1 nM,nearest-dose template,4.777153050264091,361
+1 nM,nearest-dose template,4.690977938259369,362
+1 nM,nearest-dose template,7.544047407526171,363
+1 nM,nearest-dose template,9.711353740507453,364
+1 nM,nearest-dose template,3.3028022510082433,365
+1 nM,nearest-dose template,2.7448043551007038,366
+1 nM,nearest-dose template,7.657915737216722,367
+1 nM,nearest-dose template,3.156156363244833,368
+1 nM,nearest-dose template,6.172213285119757,570
+1 nM,nearest-dose template,8.791015770172345,571
+1 nM,nearest-dose template,19.38785759171435,572
+1 nM,nearest-dose template,10.293375548061531,573
+1 nM,nearest-dose template,6.71155866059896,574
+1 nM,nearest-dose template,13.03649031642501,575
+1 nM,nearest-dose template,4.06629806396889,576
+1 nM,nearest-dose template,7.69421542818747,577
+1 nM,nearest-dose template,25.6835010758432,578
+1 nM,nearest-dose template,9.258451866068693,579
+1 nM,nearest-dose template,15.391189940360322,580
+1 nM,nearest-dose template,3.8108526531159854,581
+1 nM,nearest-dose template,5.16062433809295,582
+1 nM,nearest-dose template,5.63343345794545,583
+1 nM,nearest-dose template,18.43419811875474,584
+1 nM,nearest-dose template,20.185821447967093,585
+1 nM,nearest-dose template,7.258019308978728,586
+1 nM,nearest-dose template,16.506266988987058,587
+1 nM,nearest-dose template,9.64409515550285,588
+1 nM,nearest-dose template,9.161224336530774,589
+1 nM,nearest-dose template,5.95615766479351,590
+1 nM,nearest-dose template,13.833319449485309,591
+1 nM,nearest-dose template,14.570218655345677,636
+1 nM,nearest-dose template,3.5353530102612787,637
+1 nM,nearest-dose template,13.098360299098847,638
+1 nM,nearest-dose template,26.665453859940456,639
+1 nM,nearest-dose template,2.9101085312053203,640
+1 nM,nearest-dose template,9.00028720491154,641
+1 nM,nearest-dose template,36.200221965672284,642
+1 nM,nearest-dose template,15.109647592388178,643
+1 nM,nearest-dose template,38.93697420366181,644
+1 nM,nearest-dose template,54.66390029086276,645
+1 nM,nearest-dose template,24.739133542857616,646
+1 nM,nearest-dose template,14.950062747838311,647
+1 nM,nearest-dose template,46.83404040882414,648
+1 nM,nearest-dose template,4.6671760947893,649
+1 nM,nearest-dose template,2.715554147390746,650
+1 nM,nearest-dose template,3.32627047797493,651
+1 nM,nearest-dose template,11.25039690984014,652
+1 nM,nearest-dose template,6.507410494294887,653
+1 nM,nearest-dose template,6.0307167252486495,654
+1 nM,control template (ignore dose),2.0517375332126027,25
+1 nM,control template (ignore dose),4.631105689487915,26
+1 nM,control template (ignore dose),2.9930753240846113,27
+1 nM,control template (ignore dose),6.2713267568767055,28
+1 nM,control template (ignore dose),2.8712863775065443,29
+1 nM,control template (ignore dose),6.621362902257866,30
+1 nM,control template (ignore dose),6.812255142878319,31
+1 nM,control template (ignore dose),9.176169085545679,32
+1 nM,control template (ignore dose),5.684978920898005,33
+1 nM,control template (ignore dose),6.399631780274788,34
+1 nM,control template (ignore dose),1.4714679115329754,35
+1 nM,control template (ignore dose),7.847404544920189,36
+1 nM,control template (ignore dose),13.950802591404099,37
+1 nM,control template (ignore dose),4.352448562817769,38
+1 nM,control template (ignore dose),12.37412363073957,39
+1 nM,control template (ignore dose),8.644330871775288,40
+1 nM,control template (ignore dose),3.8894721058553654,41
+1 nM,control template (ignore dose),12.023673750202473,42
+1 nM,control template (ignore dose),5.408216930367008,43
+1 nM,control template (ignore dose),5.059910981976008,44
+1 nM,control template (ignore dose),6.435975965019337,45
+1 nM,control template (ignore dose),5.604842638916406,46
+1 nM,control template (ignore dose),3.5781097225976985,47
+1 nM,control template (ignore dose),2.7752976414213055,48
+1 nM,control template (ignore dose),3.4812597956558897,49
+1 nM,control template (ignore dose),7.4539001009895856,50
+1 nM,control template (ignore dose),4.633183934855807,51
+1 nM,control template (ignore dose),10.407595460389912,52
+1 nM,control template (ignore dose),2.4767346262271395,53
+1 nM,control template (ignore dose),4.584566416507661,54
+1 nM,control template (ignore dose),6.934936017082241,183
+1 nM,control template (ignore dose),9.45821325645873,184
+1 nM,control template (ignore dose),11.462151260035544,185
+1 nM,control template (ignore dose),14.30933715858501,186
+1 nM,control template (ignore dose),7.672856396114791,187
+1 nM,control template (ignore dose),44.70957431169479,188
+1 nM,control template (ignore dose),15.536074967286067,189
+1 nM,control template (ignore dose),10.99671867885254,190
+1 nM,control template (ignore dose),13.696660114819597,191
+1 nM,control template (ignore dose),9.035554180180036,192
+1 nM,control template (ignore dose),25.067296256821624,193
+1 nM,control template (ignore dose),5.774029210183129,194
+1 nM,control template (ignore dose),25.030262007287384,195
+1 nM,control template (ignore dose),19.589474256962554,196
+1 nM,control template (ignore dose),10.247924263451921,197
+1 nM,control template (ignore dose),6.7983378569602655,198
+1 nM,control template (ignore dose),6.878578428589946,199
+1 nM,control template (ignore dose),8.51086764968969,200
+1 nM,control template (ignore dose),6.995123552236547,201
+1 nM,control template (ignore dose),51.358991857758475,202
+1 nM,control template (ignore dose),7.502234978187134,203
+1 nM,control template (ignore dose),37.0112348853713,325
+1 nM,control template (ignore dose),20.158626873525503,326
+1 nM,control template (ignore dose),3.624795769981045,327
+1 nM,control template (ignore dose),20.338411536169872,328
+1 nM,control template (ignore dose),34.89326231794729,329
+1 nM,control template (ignore dose),8.461511277275763,330
+1 nM,control template (ignore dose),48.09234871762899,331
+1 nM,control template (ignore dose),14.986484097554603,332
+1 nM,control template (ignore dose),4.689557120583146,333
+1 nM,control template (ignore dose),5.6620244598446385,334
+1 nM,control template (ignore dose),17.15670391553214,335
+1 nM,control template (ignore dose),23.55083549186669,336
+1 nM,control template (ignore dose),10.990955265746951,337
+1 nM,control template (ignore dose),22.852403971966044,338
+1 nM,control template (ignore dose),21.37362091148005,339
+1 nM,control template (ignore dose),15.994395127607715,340
+1 nM,control template (ignore dose),14.96246500341069,341
+1 nM,control template (ignore dose),27.56257054368737,342
+1 nM,control template (ignore dose),9.11353697113568,343
+1 nM,control template (ignore dose),18.663105419749883,344
+1 nM,control template (ignore dose),2.047823369393267,345
+1 nM,control template (ignore dose),29.123683765672016,346
+1 nM,control template (ignore dose),12.673528890822158,347
+1 nM,control template (ignore dose),29.47601209382753,348
+1 nM,control template (ignore dose),82.36430159596647,349
+1 nM,control template (ignore dose),47.86082155081981,350
+1 nM,control template (ignore dose),32.64080384666745,351
+1 nM,control template (ignore dose),11.692087510949948,352
+1 nM,control template (ignore dose),16.27618161093941,353
+1 nM,control template (ignore dose),74.24851079498471,354
+1 nM,control template (ignore dose),26.934361326728517,355
+1 nM,control template (ignore dose),15.557192895841975,356
+1 nM,control template (ignore dose),50.16680624418483,357
+1 nM,control template (ignore dose),17.616616574456103,358
+1 nM,control template (ignore dose),22.405834339345148,359
+1 nM,control template (ignore dose),8.89061589169297,360
+1 nM,control template (ignore dose),17.622264117828212,361
+1 nM,control template (ignore dose),19.92108095640624,362
+1 nM,control template (ignore dose),26.218861721782734,363
+1 nM,control template (ignore dose),13.498354887573715,364
+1 nM,control template (ignore dose),20.704185715577932,365
+1 nM,control template (ignore dose),23.010678138641616,366
+1 nM,control template (ignore dose),16.403734668400205,367
+1 nM,control template (ignore dose),24.95909535502103,368
+1 nM,control template (ignore dose),32.96495165431949,570
+1 nM,control template (ignore dose),34.271084149236565,571
+1 nM,control template (ignore dose),2.48817476343507,572
+1 nM,control template (ignore dose),39.42829303847335,573
+1 nM,control template (ignore dose),19.55822956188315,574
+1 nM,control template (ignore dose),10.305973841889454,575
+1 nM,control template (ignore dose),26.439791484043717,576
+1 nM,control template (ignore dose),17.72971684117665,577
+1 nM,control template (ignore dose),57.23769236168184,578
+1 nM,control template (ignore dose),36.57769289922323,579
+1 nM,control template (ignore dose),43.96452361514801,580
+1 nM,control template (ignore dose),27.02840589350042,581
+1 nM,control template (ignore dose),22.376687392475432,582
+1 nM,control template (ignore dose),18.31559145936015,583
+1 nM,control template (ignore dose),47.89018839452458,584
+1 nM,control template (ignore dose),1.9939726883370756,585
+1 nM,control template (ignore dose),33.15840206548585,586
+1 nM,control template (ignore dose),6.398480249770739,587
+1 nM,control template (ignore dose),35.09293480399612,588
+1 nM,control template (ignore dose),22.18772211363375,589
+1 nM,control template (ignore dose),17.81693163412826,590
+1 nM,control template (ignore dose),9.543379741903985,591
+1 nM,control template (ignore dose),45.01074850874708,636
+1 nM,control template (ignore dose),25.74151234703763,637
+1 nM,control template (ignore dose),41.09451561535141,638
+1 nM,control template (ignore dose),60.709638358032294,639
+1 nM,control template (ignore dose),27.18275886811613,640
+1 nM,control template (ignore dose),37.154514832512234,641
+1 nM,control template (ignore dose),73.26368383484841,642
+1 nM,control template (ignore dose),46.370035633353545,643
+1 nM,control template (ignore dose),76.26798637033225,644
+1 nM,control template (ignore dose),96.69614073480868,645
+1 nM,control template (ignore dose),58.627197645230744,646
+1 nM,control template (ignore dose),45.861353329894236,647
+1 nM,control template (ignore dose),86.75223198948035,648
+1 nM,control template (ignore dose),30.722347630174607,649
+1 nM,control template (ignore dose),20.460973304550322,650
+1 nM,control template (ignore dose),23.416162308175508,651
+1 nM,control template (ignore dose),10.408520780527347,652
+1 nM,control template (ignore dose),15.7019658775871,653
+1 nM,control template (ignore dose),20.611130149316097,654
+2 nM,Hill(unseen dose),10.486210913123204,204
+2 nM,Hill(unseen dose),9.186514437243757,205
+2 nM,Hill(unseen dose),7.582167806631642,206
+2 nM,Hill(unseen dose),18.869075040160816,207
+2 nM,Hill(unseen dose),15.12275904341805,208
+2 nM,Hill(unseen dose),6.784690667508542,209
+2 nM,Hill(unseen dose),8.352976062986315,210
+2 nM,Hill(unseen dose),6.314880268110673,211
+2 nM,Hill(unseen dose),15.44684428867072,212
+2 nM,Hill(unseen dose),16.122932886559738,213
+2 nM,Hill(unseen dose),3.2756593089496606,214
+2 nM,Hill(unseen dose),2.939486840194391,215
+2 nM,Hill(unseen dose),2.9972335917123094,216
+2 nM,Hill(unseen dose),4.989862193997131,217
+2 nM,Hill(unseen dose),7.811254337794596,218
+2 nM,Hill(unseen dose),2.8559693171759104,219
+2 nM,Hill(unseen dose),10.196187693643429,220
+2 nM,Hill(unseen dose),30.270511458366673,221
+2 nM,Hill(unseen dose),5.583298153524524,222
+2 nM,Hill(unseen dose),7.657519211671479,223
+2 nM,Hill(unseen dose),6.953611075981669,224
+2 nM,Hill(unseen dose),10.736347263942095,301
+2 nM,Hill(unseen dose),11.834361647467198,302
+2 nM,Hill(unseen dose),1.5037905432750103,303
+2 nM,Hill(unseen dose),6.39351505618106,304
+2 nM,Hill(unseen dose),9.111748297712955,305
+2 nM,Hill(unseen dose),1.8798539463254689,306
+2 nM,Hill(unseen dose),13.03735796986453,307
+2 nM,Hill(unseen dose),14.755891027992677,308
+2 nM,Hill(unseen dose),3.6902833803900927,309
+2 nM,Hill(unseen dose),1.1701921955098307,310
+2 nM,Hill(unseen dose),9.255170010540894,311
+2 nM,Hill(unseen dose),5.088025951813057,312
+2 nM,Hill(unseen dose),13.647516894806023,313
+2 nM,Hill(unseen dose),2.4960436925266607,314
+2 nM,Hill(unseen dose),17.97758733893427,315
+2 nM,Hill(unseen dose),15.429404056964913,316
+2 nM,Hill(unseen dose),16.792115623548405,317
+2 nM,Hill(unseen dose),4.652124656913865,318
+2 nM,Hill(unseen dose),11.529794122265818,319
+2 nM,Hill(unseen dose),15.947254514579315,320
+2 nM,Hill(unseen dose),6.5758633746076685,321
+2 nM,Hill(unseen dose),18.585087939076836,322
+2 nM,Hill(unseen dose),6.688182075886876,323
+2 nM,Hill(unseen dose),11.37056026210612,324
+2 nM,Hill(unseen dose),4.222608997491957,415
+2 nM,Hill(unseen dose),13.229676884186148,416
+2 nM,Hill(unseen dose),7.104301253842131,417
+2 nM,Hill(unseen dose),10.378008908046876,418
+2 nM,Hill(unseen dose),11.540141849761302,419
+2 nM,Hill(unseen dose),8.904382749681277,420
+2 nM,Hill(unseen dose),4.406896460119133,421
+2 nM,Hill(unseen dose),5.080491542376563,422
+2 nM,Hill(unseen dose),7.148082104843903,423
+2 nM,Hill(unseen dose),13.025108529970774,424
+2 nM,Hill(unseen dose),5.4757556634692905,425
+2 nM,Hill(unseen dose),3.602942459515293,426
+2 nM,Hill(unseen dose),12.159531243142297,427
+2 nM,Hill(unseen dose),57.698874820249,428
+2 nM,Hill(unseen dose),1.7324303289575627,429
+2 nM,Hill(unseen dose),78.34450773059991,430
+2 nM,Hill(unseen dose),14.417548069085578,431
+2 nM,Hill(unseen dose),10.14922951811653,432
+2 nM,Hill(unseen dose),8.734574727285812,433
+2 nM,Hill(unseen dose),3.384158055401701,434
+2 nM,Hill(unseen dose),8.027884340230269,435
+2 nM,Hill(unseen dose),1.7861022806394888,436
+2 nM,Hill(unseen dose),53.93057522861019,546
+2 nM,Hill(unseen dose),36.299256431985725,547
+2 nM,Hill(unseen dose),52.05300389081613,548
+2 nM,Hill(unseen dose),8.697397480028334,549
+2 nM,Hill(unseen dose),16.48863658530421,550
+2 nM,Hill(unseen dose),16.880998244923802,551
+2 nM,Hill(unseen dose),74.37727370870564,552
+2 nM,Hill(unseen dose),46.2595526465647,553
+2 nM,Hill(unseen dose),45.296472041873045,554
+2 nM,Hill(unseen dose),4.992785381326287,555
+2 nM,Hill(unseen dose),8.700292172047055,556
+2 nM,Hill(unseen dose),34.75667655280225,557
+2 nM,Hill(unseen dose),29.969737023147434,558
+2 nM,Hill(unseen dose),10.589685828374432,559
+2 nM,Hill(unseen dose),8.991731365482284,560
+2 nM,Hill(unseen dose),20.40782867766747,561
+2 nM,Hill(unseen dose),7.644907184942443,562
+2 nM,Hill(unseen dose),10.37382501590035,563
+2 nM,Hill(unseen dose),34.85993673844333,564
+2 nM,Hill(unseen dose),10.987587990132232,565
+2 nM,Hill(unseen dose),46.911467267649996,566
+2 nM,Hill(unseen dose),21.379689322807277,567
+2 nM,Hill(unseen dose),5.002023163359407,568
+2 nM,Hill(unseen dose),11.694769207319835,569
+2 nM,Hill(unseen dose),5.070423717827461,655
+2 nM,Hill(unseen dose),10.78804925947747,656
+2 nM,Hill(unseen dose),54.36228435671789,657
+2 nM,Hill(unseen dose),13.22267835825344,658
+2 nM,Hill(unseen dose),25.935359419109112,659
+2 nM,Hill(unseen dose),35.90294621092289,660
+2 nM,Hill(unseen dose),48.97498293760889,661
+2 nM,Hill(unseen dose),24.728742662057396,662
+2 nM,Hill(unseen dose),8.021295676776088,663
+2 nM,Hill(unseen dose),13.278845626375968,664
+2 nM,Hill(unseen dose),7.900672513977697,665
+2 nM,Hill(unseen dose),29.526659142515673,666
+2 nM,Hill(unseen dose),41.741211718442756,667
+2 nM,Hill(unseen dose),41.97114840939681,668
+2 nM,Hill(unseen dose),6.721728627609548,669
+2 nM,Hill(unseen dose),46.76618127664936,670
+2 nM,Hill(unseen dose),37.51579084348201,671
+2 nM,Hill(unseen dose),12.935448515837072,672
+2 nM,Hill(unseen dose),4.442964275934267,673
+2 nM,Hill(unseen dose),29.547597910105587,674
+2 nM,Hill(unseen dose),17.656032364789866,675
+2 nM,Hill(unseen dose),1.1323538877693162,676
+2 nM,Hill(unseen dose),46.306086944764694,677
+2 nM,Hill(unseen dose),4.699506486994075,678
+2 nM,log-dose interp (saturating),9.62542341254769,204
+2 nM,log-dose interp (saturating),8.308710417876242,205
+2 nM,log-dose interp (saturating),6.799481693320261,206
+2 nM,log-dose interp (saturating),18.084904801139874,207
+2 nM,log-dose interp (saturating),14.302968378336555,208
+2 nM,log-dose interp (saturating),5.966059531886171,209
+2 nM,log-dose interp (saturating),7.454366913942957,210
+2 nM,log-dose interp (saturating),5.384390680603775,211
+2 nM,log-dose interp (saturating),16.55769835189113,212
+2 nM,log-dose interp (saturating),17.276319339111907,213
+2 nM,log-dose interp (saturating),2.327367607456742,214
+2 nM,log-dose interp (saturating),2.0375409393176733,215
+2 nM,log-dose interp (saturating),2.1458583924014665,216
+2 nM,log-dose interp (saturating),4.120373641761637,217
+2 nM,log-dose interp (saturating),6.924706441241615,218
+2 nM,log-dose interp (saturating),3.8969276807128055,219
+2 nM,log-dose interp (saturating),9.328077271551601,220
+2 nM,log-dose interp (saturating),29.62262055597955,221
+2 nM,log-dose interp (saturating),4.741227909494484,222
+2 nM,log-dose interp (saturating),6.834066277456026,223
+2 nM,log-dose interp (saturating),6.08796797532585,224
+2 nM,log-dose interp (saturating),9.832909914652097,301
+2 nM,log-dose interp (saturating),11.015372695317346,302
+2 nM,log-dose interp (saturating),1.904110322030069,303
+2 nM,log-dose interp (saturating),5.4885674280708825,304
+2 nM,log-dose interp (saturating),8.233034486249478,305
+2 nM,log-dose interp (saturating),1.3411765508050284,306
+2 nM,log-dose interp (saturating),14.13061424669831,307
+2 nM,log-dose interp (saturating),13.932185907959536,308
+2 nM,log-dose interp (saturating),3.8078657996856204,309
+2 nM,log-dose interp (saturating),1.4367816163932479,310
+2 nM,log-dose interp (saturating),10.312230489804003,311
+2 nM,log-dose interp (saturating),4.205873603413905,312
+2 nM,log-dose interp (saturating),12.812525493900202,313
+2 nM,log-dose interp (saturating),2.7917024234592134,314
+2 nM,log-dose interp (saturating),17.184978909142508,315
+2 nM,log-dose interp (saturating),14.611875827567486,316
+2 nM,log-dose interp (saturating),15.992022819140328,317
+2 nM,log-dose interp (saturating),4.67035057352738,318
+2 nM,log-dose interp (saturating),12.608518472863237,319
+2 nM,log-dose interp (saturating),15.135998125236053,320
+2 nM,log-dose interp (saturating),5.677395823925092,321
+2 nM,log-dose interp (saturating),17.798090843652876,322
+2 nM,log-dose interp (saturating),5.834139601606146,323
+2 nM,log-dose interp (saturating),10.513628251559041,324
+2 nM,log-dose interp (saturating),5.051592132656081,415
+2 nM,log-dose interp (saturating),12.391016061987079,416
+2 nM,log-dose interp (saturating),6.210854002745378,417
+2 nM,log-dose interp (saturating),11.389105934916598,418
+2 nM,log-dose interp (saturating),11.099310412540284,419
+2 nM,log-dose interp (saturating),8.023687273392333,420
+2 nM,log-dose interp (saturating),3.4701045863844864,421
+2 nM,log-dose interp (saturating),4.162733927958427,422
+2 nM,log-dose interp (saturating),8.087973416110831,423
+2 nM,log-dose interp (saturating),12.184306836962744,424
+2 nM,log-dose interp (saturating),4.562346413423551,425
+2 nM,log-dose interp (saturating),2.67095057028093,426
+2 nM,log-dose interp (saturating),11.310265562659671,427
+2 nM,log-dose interp (saturating),59.22427987019074,428
+2 nM,log-dose interp (saturating),1.5227663879902331,429
+2 nM,log-dose interp (saturating),80.06949045387535,430
+2 nM,log-dose interp (saturating),13.594661041010841,431
+2 nM,log-dose interp (saturating),9.24444486044572,432
+2 nM,log-dose interp (saturating),7.905607438418985,433
+2 nM,log-dose interp (saturating),4.430373212243481,434
+2 nM,log-dose interp (saturating),7.1261132649620755,435
+2 nM,log-dose interp (saturating),1.2353098090862504,436
+2 nM,log-dose interp (saturating),55.420608292973114,546
+2 nM,log-dose interp (saturating),37.56393678944545,547
+2 nM,log-dose interp (saturating),53.52730689292417,548
+2 nM,log-dose interp (saturating),9.748758877877917,549
+2 nM,log-dose interp (saturating),17.645686118822155,550
+2 nM,log-dose interp (saturating),18.06363601021971,551
+2 nM,log-dose interp (saturating),76.06585369993422,552
+2 nM,log-dose interp (saturating),47.71219970139685,553
+2 nM,log-dose interp (saturating),46.75992108203938,554
+2 nM,log-dose interp (saturating),4.65241825965881,555
+2 nM,log-dose interp (saturating),9.710762064547064,556
+2 nM,log-dose interp (saturating),36.05990222951373,557
+2 nM,log-dose interp (saturating),31.21994698762538,558
+2 nM,log-dose interp (saturating),11.469163579742098,559
+2 nM,log-dose interp (saturating),10.0463817514574,560
+2 nM,log-dose interp (saturating),21.57265850112126,561
+2 nM,log-dose interp (saturating),8.734023921791719,562
+2 nM,log-dose interp (saturating),11.435091054997077,563
+2 nM,log-dose interp (saturating),36.16481756357403,564
+2 nM,log-dose interp (saturating),12.105043842877388,565
+2 nM,log-dose interp (saturating),48.27287881315828,566
+2 nM,log-dose interp (saturating),22.553339863807608,567
+2 nM,log-dose interp (saturating),5.838144531007733,568
+2 nM,log-dose interp (saturating),12.583673544473292,569
+2 nM,log-dose interp (saturating),4.194317048359017,655
+2 nM,log-dose interp (saturating),9.930250494058601,656
+2 nM,log-dose interp (saturating),55.855983953466506,657
+2 nM,log-dose interp (saturating),14.215527677184243,658
+2 nM,log-dose interp (saturating),27.148612082164025,659
+2 nM,log-dose interp (saturating),37.21793063624409,660
+2 nM,log-dose interp (saturating),50.41674335700827,661
+2 nM,log-dose interp (saturating),25.935350550875086,662
+2 nM,log-dose interp (saturating),7.132456900127429,663
+2 nM,log-dose interp (saturating),14.375711598628198,664
+2 nM,log-dose interp (saturating),7.265238391573374,665
+2 nM,log-dose interp (saturating),30.780479404446222,666
+2 nM,log-dose interp (saturating),43.11205127547824,667
+2 nM,log-dose interp (saturating),43.34458361913233,668
+2 nM,log-dose interp (saturating),5.854311171987077,669
+2 nM,log-dose interp (saturating),48.1866410021335,670
+2 nM,log-dose interp (saturating),38.847262720113456,671
+2 nM,log-dose interp (saturating),13.969675307717116,672
+2 nM,log-dose interp (saturating),4.45943015299632,673
+2 nM,log-dose interp (saturating),30.752766571755036,674
+2 nM,log-dose interp (saturating),18.79498983631317,675
+2 nM,log-dose interp (saturating),1.251418576534267,676
+2 nM,log-dose interp (saturating),47.71398027701269,677
+2 nM,log-dose interp (saturating),5.625735141542189,678
+2 nM,nearest-dose template,11.4350438122329,204
+2 nM,nearest-dose template,10.455353818325516,205
+2 nM,nearest-dose template,9.450176185931255,206
+2 nM,nearest-dose template,19.944773119386873,207
+2 nM,nearest-dose template,16.36506431796644,208
+2 nM,nearest-dose template,8.367859379915313,209
+2 nM,nearest-dose template,9.213507433234563,210
+2 nM,nearest-dose template,7.217971387070787,211
+2 nM,nearest-dose template,14.24189419908752,212
+2 nM,nearest-dose template,15.267030976969753,213
+2 nM,nearest-dose template,4.444508725629143,214
+2 nM,nearest-dose template,4.501788754466812,215
+2 nM,nearest-dose template,4.647178589609389,216
+2 nM,nearest-dose template,6.714422550490956,217
+2 nM,nearest-dose template,8.540031476108478,218
+2 nM,nearest-dose template,1.7280070395810143,219
+2 nM,nearest-dose template,11.503044317994462,220
+2 nM,nearest-dose template,31.362500549885397,221
+2 nM,nearest-dose template,7.087760180080127,222
+2 nM,nearest-dose template,8.998952638819253,223
+2 nM,nearest-dose template,8.338754891171346,224
+2 nM,nearest-dose template,12.091423010031194,301
+2 nM,nearest-dose template,12.621952686897059,302
+2 nM,nearest-dose template,1.2537199638543373,303
+2 nM,nearest-dose template,7.754911581093403,304
+2 nM,nearest-dose template,10.433150434302307,305
+2 nM,nearest-dose template,3.975578851314719,306
+2 nM,nearest-dose template,11.39807559979856,307
+2 nM,nearest-dose template,15.99975779144986,308
+2 nM,nearest-dose template,4.50626004594245,309
+2 nM,nearest-dose template,2.2464821738546417,310
+2 nM,nearest-dose template,7.67468011645683,311
+2 nM,nearest-dose template,6.457019401922505,312
+2 nM,nearest-dose template,14.901643337287277,313
+2 nM,nearest-dose template,3.6474447300686568,314
+2 nM,nearest-dose template,19.17409234785615,315
+2 nM,nearest-dose template,16.66004382886558,316
+2 nM,nearest-dose template,17.675621775156223,317
+2 nM,nearest-dose template,3.342049132777056,318
+2 nM,nearest-dose template,9.912874299925093,319
+2 nM,nearest-dose template,17.18335092235893,320
+2 nM,nearest-dose template,7.56403969599596,321
+2 nM,nearest-dose template,19.92823613228695,322
+2 nM,nearest-dose template,8.121792099207218,323
+2 nM,nearest-dose template,12.658541716212564,324
+2 nM,nearest-dose template,1.7410772652422488,415
+2 nM,nearest-dose template,14.493678581027131,416
+2 nM,nearest-dose template,8.460495523540128,417
+2 nM,nearest-dose template,8.639735554586446,418
+2 nM,nearest-dose template,11.64585516608107,419
+2 nM,nearest-dose template,9.892901917980224,420
+2 nM,nearest-dose template,5.567236198414537,421
+2 nM,nearest-dose template,6.393871771730774,422
+2 nM,nearest-dose template,5.3021249511864506,423
+2 nM,nearest-dose template,14.29041053667689,424
+2 nM,nearest-dose template,6.8547170029051046,425
+2 nM,nearest-dose template,5.004245215474463,426
+2 nM,nearest-dose template,13.35609821569746,427
+2 nM,nearest-dose template,55.41394573771393,428
+2 nM,nearest-dose template,3.1611003580364976,429
+2 nM,nearest-dose template,75.75915292444867,430
+2 nM,nearest-dose template,15.327322208862014,431
+2 nM,nearest-dose template,11.19853484479492,432
+2 nM,nearest-dose template,10.113551473411047,433
+2 nM,nearest-dose template,2.4695706149086853,434
+2 nM,nearest-dose template,9.138417019680986,435
+2 nM,nearest-dose template,3.21352880780158,436
+2 nM,nearest-dose template,51.71131371613086,546
+2 nM,nearest-dose template,34.14799098134188,547
+2 nM,nearest-dose template,49.885902272954105,548
+2 nM,nearest-dose template,7.121871184552425,549
+2 nM,nearest-dose template,15.627672095703021,550
+2 nM,nearest-dose template,15.829885041443362,551
+2 nM,nearest-dose template,71.86963949311101,552
+2 nM,nearest-dose template,45.21127040224775,553
+2 nM,nearest-dose template,44.58413216204313,554
+2 nM,nearest-dose template,5.3969528856438655,555
+2 nM,nearest-dose template,7.002644937096362,556
+2 nM,nearest-dose template,32.80147397381068,557
+2 nM,nearest-dose template,28.210276869603597,558
+2 nM,nearest-dose template,8.117719726395627,559
+2 nM,nearest-dose template,7.416476083886936,560
+2 nM,nearest-dose template,18.664625227512587,561
+2 nM,nearest-dose template,6.688735852722965,562
+2 nM,nearest-dose template,9.200688008928873,563
+2 nM,nearest-dose template,32.90997411666218,564
+2 nM,nearest-dose template,10.446855292584441,565
+2 nM,nearest-dose template,44.575998587414176,566
+2 nM,nearest-dose template,19.616451715089546,567
+2 nM,nearest-dose template,3.78771304669666,568
+2 nM,nearest-dose template,9.03384853253992,569
+2 nM,nearest-dose template,7.062913175152341,655
+2 nM,nearest-dose template,11.73603494161589,656
+2 nM,nearest-dose template,52.131540104515395,657
+2 nM,nearest-dose template,11.292658295965166,658
+2 nM,nearest-dose template,24.661220782548014,659
+2 nM,nearest-dose template,33.938021856684294,660
+2 nM,nearest-dose template,46.82405790426366,661
+2 nM,nearest-dose template,22.92275107787818,662
+2 nM,nearest-dose template,9.362837689828964,663
+2 nM,nearest-dose template,11.649137929356318,664
+2 nM,nearest-dose template,9.243232784835723,665
+2 nM,nearest-dose template,27.659387236618315,666
+2 nM,nearest-dose template,39.68535476379037,667
+2 nM,nearest-dose template,39.91577270085503,668
+2 nM,nearest-dose template,7.926383659097053,669
+2 nM,nearest-dose template,44.64792524683626,670
+2 nM,nearest-dose template,35.536596911499494,671
+2 nM,nearest-dose template,10.925005479163092,672
+2 nM,nearest-dose template,4.6392833974047285,673
+2 nM,nearest-dose template,27.783818168637087,674
+2 nM,nearest-dose template,15.960351502710138,675
+2 nM,nearest-dose template,1.6287193445232995,676
+2 nM,nearest-dose template,44.51928396526908,677
+2 nM,nearest-dose template,2.7826605201856958,678
+2 nM,control template (ignore dose),7.144347342269754,204
+2 nM,control template (ignore dose),8.1844747544548,205
+2 nM,control template (ignore dose),9.723449942013113,206
+2 nM,control template (ignore dose),2.8811019276796213,207
+2 nM,control template (ignore dose),4.107523992476505,208
+2 nM,control template (ignore dose),11.23232780792308,209
+2 nM,control template (ignore dose),9.518972435005931,210
+2 nM,control template (ignore dose),11.149549774810525,211
+2 nM,control template (ignore dose),38.125637261520026,212
+2 nM,control template (ignore dose),38.25127470704776,213
+2 nM,control template (ignore dose),16.405355981336754,214
+2 nM,control template (ignore dose),16.143439549564963,215
+2 nM,control template (ignore dose),14.475010439185695,216
+2 nM,control template (ignore dose),11.677970052937345,217
+2 nM,control template (ignore dose),10.21573425633919,218
+2 nM,control template (ignore dose),23.18845222774858,219
+2 nM,control template (ignore dose),7.168622787543166,220
+2 nM,control template (ignore dose),17.794120841645654,221
+2 nM,control template (ignore dose),11.996648234792483,222
+2 nM,control template (ignore dose),8.457496192254407,223
+2 nM,control template (ignore dose),8.585490460542275,224
+2 nM,control template (ignore dose),5.263368012458024,301
+2 nM,control template (ignore dose),4.90331572207275,302
+2 nM,control template (ignore dose),19.457426814914047,303
+2 nM,control template (ignore dose),10.920493865446215,304
+2 nM,control template (ignore dose),6.336616080448584,305
+2 nM,control template (ignore dose),16.888135088318094,306
+2 nM,control template (ignore dose),35.71364714166818,307
+2 nM,control template (ignore dose),2.0820189855202202,308
+2 nM,control template (ignore dose),21.60072581210516,309
+2 nM,control template (ignore dose),19.808244921708795,310
+2 nM,control template (ignore dose),31.1812743559306,311
+2 nM,control template (ignore dose),11.432632788943064,312
+2 nM,control template (ignore dose),2.240140091980968,313
+2 nM,control template (ignore dose),16.37777014967286,314
+2 nM,control template (ignore dose),1.5383704344957523,315
+2 nM,control template (ignore dose),1.3519741072698281,316
+2 nM,control template (ignore dose),1.424259341651168,317
+2 nM,control template (ignore dose),21.509087684504674,318
+2 nM,control template (ignore dose),33.9047369452993,319
+2 nM,control template (ignore dose),5.840528810890462,320
+2 nM,control template (ignore dose),11.627758732750557,321
+2 nM,control template (ignore dose),3.698573558993986,322
+2 nM,control template (ignore dose),11.360116873341678,323
+2 nM,control template (ignore dose),5.078602656589879,324
+2 nM,control template (ignore dose),22.221634897886165,415
+2 nM,control template (ignore dose),2.658528364416588,416
+2 nM,control template (ignore dose),11.139959547734854,417
+2 nM,control template (ignore dose),32.35247778368182,418
+2 nM,control template (ignore dose),6.8351213172260925,419
+2 nM,control template (ignore dose),9.362444175743157,420
+2 nM,control template (ignore dose),13.818623307976525,421
+2 nM,control template (ignore dose),12.913030752224616,422
+2 nM,control template (ignore dose),25.913862234490146,423
+2 nM,control template (ignore dose),4.2861354611038625,424
+2 nM,control template (ignore dose),11.087377255019781,425
+2 nM,control template (ignore dose),15.106787203825107,426
+2 nM,control template (ignore dose),5.07606493534414,427
+2 nM,control template (ignore dose),89.33908493592513,428
+2 nM,control template (ignore dose),16.171735433485008,429
+2 nM,control template (ignore dose),114.1242000505707,430
+2 nM,control template (ignore dose),2.9440870416431024,431
+2 nM,control template (ignore dose),7.399886256589492,432
+2 nM,control template (ignore dose),8.529526304103326,433
+2 nM,control template (ignore dose),25.039840631012844,434
+2 nM,control template (ignore dose),9.591724723113108,435
+2 nM,control template (ignore dose),15.169814601520414,436
+2 nM,control template (ignore dose),84.83874216422129,546
+2 nM,control template (ignore dose),61.88346565291517,547
+2 nM,control template (ignore dose),82.63861224484774,548
+2 nM,control template (ignore dose),30.50482608450841,549
+2 nM,control template (ignore dose),40.18862429646719,550
+2 nM,control template (ignore dose),39.765575776736384,551
+2 nM,control template (ignore dose),109.4049088684525,552
+2 nM,control template (ignore dose),76.00774379621008,553
+2 nM,control template (ignore dose),75.29867421678294,554
+2 nM,control template (ignore dose),13.65046762600826,555
+2 nM,control template (ignore dose),29.15332674414769,556
+2 nM,control template (ignore dose),61.78800416940462,557
+2 nM,control template (ignore dose),55.49726388340055,558
+2 nM,control template (ignore dose),30.305477817926818,559
+2 nM,control template (ignore dose),30.868056294772963,560
+2 nM,control template (ignore dose),44.569136124377096,561
+2 nM,control template (ignore dose),30.299976379520988,562
+2 nM,control template (ignore dose),31.077900830966744,563
+2 nM,control template (ignore dose),61.926599048955254,564
+2 nM,control template (ignore dose),33.889155967056375,565
+2 nM,control template (ignore dose),74.44190974020238,566
+2 nM,control template (ignore dose),45.72307095294553,567
+2 nM,control template (ignore dose),24.242073492200074,568
+2 nM,control template (ignore dose),30.150271999704074,569
+2 nM,control template (ignore dose),12.764056644945176,655
+2 nM,control template (ignore dose),6.448286242684466,656
+2 nM,control template (ignore dose),85.34572448899908,657
+2 nM,control template (ignore dose),32.381622420578665,658
+2 nM,control template (ignore dose),50.690575996040636,659
+2 nM,control template (ignore dose),63.17920154525788,660
+2 nM,control template (ignore dose),78.88135423157281,661
+2 nM,control template (ignore dose),49.756590775440955,662
+2 nM,control template (ignore dose),10.413831454395506,663
+2 nM,control template (ignore dose),36.03195499270541,664
+2 nM,control template (ignore dose),10.56023897982815,665
+2 nM,control template (ignore dose),55.53502126965498,666
+2 nM,control template (ignore dose),70.17507921016256,667
+2 nM,control template (ignore dose),70.45942328139854,668
+2 nM,control template (ignore dose),9.323215154074768,669
+2 nM,control template (ignore dose),76.23082905457308,670
+2 nM,control template (ignore dose),65.13538699276286,671
+2 nM,control template (ignore dose),35.136176687127744,672
+2 nM,control template (ignore dose),21.982757323941808,673
+2 nM,control template (ignore dose),54.53100553443419,674
+2 nM,control template (ignore dose),41.28183073933117,675
+2 nM,control template (ignore dose),20.30055875408321,676
+2 nM,control template (ignore dose),75.0481211813367,677
+2 nM,control template (ignore dose),25.209558901834278,678
+4 nM,Hill(unseen dose),4.54592689139812,0
+4 nM,Hill(unseen dose),13.863592495454569,1
+4 nM,Hill(unseen dose),13.562821527888447,2
+4 nM,Hill(unseen dose),13.342554918953356,3
+4 nM,Hill(unseen dose),4.555400616088433,4
+4 nM,Hill(unseen dose),8.525175287387482,5
+4 nM,Hill(unseen dose),2.082608150619583,6
+4 nM,Hill(unseen dose),16.484923635738912,7
+4 nM,Hill(unseen dose),14.767480241776449,8
+4 nM,Hill(unseen dose),9.906610835555155,9
+4 nM,Hill(unseen dose),5.26037948912314,10
+4 nM,Hill(unseen dose),15.369742287780358,11
+4 nM,Hill(unseen dose),14.795166178744553,12
+4 nM,Hill(unseen dose),11.19486103108632,13
+4 nM,Hill(unseen dose),14.015186513127798,14
+4 nM,Hill(unseen dose),11.440094375077692,15
+4 nM,Hill(unseen dose),4.387115501191559,16
+4 nM,Hill(unseen dose),20.813575405903816,17
+4 nM,Hill(unseen dose),7.534359960047568,18
+4 nM,Hill(unseen dose),8.78211861213065,19
+4 nM,Hill(unseen dose),17.317061728740367,20
+4 nM,Hill(unseen dose),14.461639626867594,21
+4 nM,Hill(unseen dose),13.695027606689875,22
+4 nM,Hill(unseen dose),2.4612186458913174,23
+4 nM,Hill(unseen dose),13.09395264596219,24
+4 nM,Hill(unseen dose),3.565163574137224,55
+4 nM,Hill(unseen dose),10.405996188425396,56
+4 nM,Hill(unseen dose),4.175927911336689,57
+4 nM,Hill(unseen dose),2.6858785138273813,58
+4 nM,Hill(unseen dose),19.00134485779718,59
+4 nM,Hill(unseen dose),9.435066212094084,60
+4 nM,Hill(unseen dose),21.650490615137898,61
+4 nM,Hill(unseen dose),2.8616574475728953,62
+4 nM,Hill(unseen dose),10.970799579389988,63
+4 nM,Hill(unseen dose),18.216346304877934,225
+4 nM,Hill(unseen dose),13.322794089842688,226
+4 nM,Hill(unseen dose),13.605373004224008,227
+4 nM,Hill(unseen dose),15.426180639228516,228
+4 nM,Hill(unseen dose),28.259694734748987,229
+4 nM,Hill(unseen dose),23.31916150411893,230
+4 nM,Hill(unseen dose),12.843901137602161,231
+4 nM,Hill(unseen dose),24.786441291377304,232
+4 nM,Hill(unseen dose),14.912628903168008,233
+4 nM,Hill(unseen dose),20.746506861489774,234
+4 nM,Hill(unseen dose),20.966684802334996,235
+4 nM,Hill(unseen dose),20.932394676678054,236
+4 nM,Hill(unseen dose),9.790005446974687,237
+4 nM,Hill(unseen dose),27.634644388737627,238
+4 nM,Hill(unseen dose),6.868856763199418,239
+4 nM,Hill(unseen dose),7.735686305684267,240
+4 nM,Hill(unseen dose),25.109429156500816,241
+4 nM,Hill(unseen dose),21.80530590100832,242
+4 nM,Hill(unseen dose),17.79451164749654,243
+4 nM,Hill(unseen dose),2.4334621517619732,255
+4 nM,Hill(unseen dose),7.935899376197356,256
+4 nM,Hill(unseen dose),22.61537617394654,257
+4 nM,Hill(unseen dose),38.36655688025953,258
+4 nM,Hill(unseen dose),5.355657545392317,259
+4 nM,Hill(unseen dose),24.624690971078532,260
+4 nM,Hill(unseen dose),24.11088843421026,261
+4 nM,Hill(unseen dose),9.716067065958441,262
+4 nM,Hill(unseen dose),4.002520446655817,263
+4 nM,Hill(unseen dose),28.498855364456542,264
+4 nM,Hill(unseen dose),8.448267755058893,265
+4 nM,Hill(unseen dose),19.417468726223586,266
+4 nM,Hill(unseen dose),37.536159365745924,267
+4 nM,Hill(unseen dose),22.59404569497012,268
+4 nM,Hill(unseen dose),7.758258770183954,269
+4 nM,Hill(unseen dose),18.574665561943764,270
+4 nM,Hill(unseen dose),13.666049792107907,271
+4 nM,Hill(unseen dose),27.4652219880183,272
+4 nM,Hill(unseen dose),10.005864973336326,273
+4 nM,Hill(unseen dose),21.127677633834324,274
+4 nM,Hill(unseen dose),31.36770670571715,275
+4 nM,Hill(unseen dose),6.147908864843587,276
+4 nM,Hill(unseen dose),28.749245403941487,369
+4 nM,Hill(unseen dose),6.20342755754653,370
+4 nM,Hill(unseen dose),4.0414071577664785,371
+4 nM,Hill(unseen dose),13.3804913066497,372
+4 nM,Hill(unseen dose),26.495470747560102,373
+4 nM,Hill(unseen dose),16.911984473245838,374
+4 nM,Hill(unseen dose),9.11881123294919,375
+4 nM,Hill(unseen dose),19.397354383932168,376
+4 nM,Hill(unseen dose),22.982688658668945,377
+4 nM,Hill(unseen dose),22.045604053760893,378
+4 nM,Hill(unseen dose),18.235714667340137,379
+4 nM,Hill(unseen dose),23.962690707798032,380
+4 nM,Hill(unseen dose),10.006814706640055,381
+4 nM,Hill(unseen dose),5.117463748430204,382
+4 nM,Hill(unseen dose),13.257650584657622,383
+4 nM,Hill(unseen dose),18.8177617710531,384
+4 nM,Hill(unseen dose),11.169403688182285,385
+4 nM,Hill(unseen dose),5.620402109432113,386
+4 nM,Hill(unseen dose),17.179954490929877,387
+4 nM,Hill(unseen dose),27.44522542859557,388
+4 nM,Hill(unseen dose),21.605772846202886,389
+4 nM,Hill(unseen dose),17.73053600561674,390
+4 nM,Hill(unseen dose),23.09862170801516,391
+4 nM,Hill(unseen dose),19.251463115442753,525
+4 nM,Hill(unseen dose),12.825136718329317,526
+4 nM,Hill(unseen dose),5.261575517663094,527
+4 nM,Hill(unseen dose),1.5782968158887838,528
+4 nM,Hill(unseen dose),5.628967608027819,529
+4 nM,Hill(unseen dose),12.549548655388746,530
+4 nM,Hill(unseen dose),16.229337999362787,531
+4 nM,Hill(unseen dose),20.246294725155934,532
+4 nM,Hill(unseen dose),4.237646805422931,533
+4 nM,Hill(unseen dose),18.150340042486377,534
+4 nM,Hill(unseen dose),27.063482715117082,535
+4 nM,Hill(unseen dose),19.998998229316246,536
+4 nM,Hill(unseen dose),23.992136234027853,537
+4 nM,Hill(unseen dose),10.55111240200842,538
+4 nM,Hill(unseen dose),4.995255273226146,539
+4 nM,Hill(unseen dose),32.64162485824939,540
+4 nM,Hill(unseen dose),5.662374244225623,541
+4 nM,Hill(unseen dose),7.666767438589273,542
+4 nM,Hill(unseen dose),16.146838416351255,543
+4 nM,Hill(unseen dose),19.670226434954614,544
+4 nM,Hill(unseen dose),10.715266676637505,545
+4 nM,Hill(unseen dose),1.768852595818456,679
+4 nM,Hill(unseen dose),21.799582838182946,680
+4 nM,Hill(unseen dose),5.790342047210281,681
+4 nM,Hill(unseen dose),9.111479122543741,682
+4 nM,Hill(unseen dose),26.860664192654347,683
+4 nM,Hill(unseen dose),11.375516217929388,684
+4 nM,Hill(unseen dose),16.279994672434768,685
+4 nM,Hill(unseen dose),28.321319479230215,686
+4 nM,Hill(unseen dose),13.401595475279871,687
+4 nM,Hill(unseen dose),30.050445399512803,688
+4 nM,Hill(unseen dose),18.57819679582787,689
+4 nM,Hill(unseen dose),10.728315014147835,690
+4 nM,Hill(unseen dose),14.543303628769705,691
+4 nM,Hill(unseen dose),19.986437478537926,692
+4 nM,Hill(unseen dose),10.743212882285121,693
+4 nM,Hill(unseen dose),8.777545668666582,694
+4 nM,Hill(unseen dose),15.711769960760568,695
+4 nM,Hill(unseen dose),7.705207235691463,696
+4 nM,Hill(unseen dose),8.922744111164022,697
+4 nM,Hill(unseen dose),31.13665949683192,698
+4 nM,log-dose interp (saturating),2.505026282688395,0
+4 nM,log-dose interp (saturating),6.268916797786975,1
+4 nM,log-dose interp (saturating),6.901550052924407,2
+4 nM,log-dose interp (saturating),6.679180403735523,3
+4 nM,log-dose interp (saturating),1.8584687054814648,4
+4 nM,log-dose interp (saturating),1.153369955649956,5
+4 nM,log-dose interp (saturating),6.526776254982372,6
+4 nM,log-dose interp (saturating),10.0621259458022,7
+4 nM,log-dose interp (saturating),8.212652908200363,8
+4 nM,log-dose interp (saturating),3.027039754672848,9
+4 nM,log-dose interp (saturating),9.572267203429597,10
+4 nM,log-dose interp (saturating),8.046337078180228,11
+4 nM,log-dose interp (saturating),7.839582426794525,12
+4 nM,log-dose interp (saturating),4.872750818687986,13
+4 nM,log-dose interp (saturating),7.228072234590154,14
+4 nM,log-dose interp (saturating),4.089040597639141,15
+4 nM,log-dose interp (saturating),2.201657363370123,16
+4 nM,log-dose interp (saturating),13.710407817033705,17
+4 nM,log-dose interp (saturating),1.187895282549618,18
+4 nM,log-dose interp (saturating),4.144521528666041,19
+4 nM,log-dose interp (saturating),10.556586466210677,20
+4 nM,log-dose interp (saturating),7.1762408334566405,21
+4 nM,log-dose interp (saturating),7.05777507873716,22
+4 nM,log-dose interp (saturating),10.051944314913012,23
+4 nM,log-dose interp (saturating),5.953559218028836,24
+4 nM,log-dose interp (saturating),8.422174168888397,55
+4 nM,log-dose interp (saturating),4.220080068423491,56
+4 nM,log-dose interp (saturating),5.055826810255723,57
+4 nM,log-dose interp (saturating),10.786165487385016,58
+4 nM,log-dose interp (saturating),12.771554392993215,59
+4 nM,log-dose interp (saturating),2.594146276700335,60
+4 nM,log-dose interp (saturating),15.62462483343707,61
+4 nM,log-dose interp (saturating),4.157636483510194,62
+4 nM,log-dose interp (saturating),4.120934523783598,63
+4 nM,log-dose interp (saturating),11.839239159890278,225
+4 nM,log-dose interp (saturating),7.378938155563183,226
+4 nM,log-dose interp (saturating),12.199382945036005,227
+4 nM,log-dose interp (saturating),8.519829050127026,228
+4 nM,log-dose interp (saturating),22.07367887706077,229
+4 nM,log-dose interp (saturating),16.751555292596244,230
+4 nM,log-dose interp (saturating),5.296486388629375,231
+4 nM,log-dose interp (saturating),19.376071432445208,232
+4 nM,log-dose interp (saturating),7.8981515916029865,233
+4 nM,log-dose interp (saturating),12.697242970183838,234
+4 nM,log-dose interp (saturating),14.54494935698667,235
+4 nM,log-dose interp (saturating),14.684023112330252,236
+4 nM,log-dose interp (saturating),2.1606216035707373,237
+4 nM,log-dose interp (saturating),21.658122074647483,238
+4 nM,log-dose interp (saturating),6.707180460449447,239
+4 nM,log-dose interp (saturating),3.7207482812563106,240
+4 nM,log-dose interp (saturating),18.97031261081264,241
+4 nM,log-dose interp (saturating),15.323553105854614,242
+4 nM,log-dose interp (saturating),11.183548463061127,243
+4 nM,log-dose interp (saturating),6.314850061852363,255
+4 nM,log-dose interp (saturating),1.3689222297812556,256
+4 nM,log-dose interp (saturating),15.708125537547565,257
+4 nM,log-dose interp (saturating),33.62612794159264,258
+4 nM,log-dose interp (saturating),5.973316432944714,259
+4 nM,log-dose interp (saturating),17.89784791073516,260
+4 nM,log-dose interp (saturating),17.044878130344575,261
+4 nM,log-dose interp (saturating),3.8576654028007744,262
+4 nM,log-dose interp (saturating),12.32532415174743,263
+4 nM,log-dose interp (saturating),22.771775536558884,264
+4 nM,log-dose interp (saturating),3.843805745755699,265
+4 nM,log-dose interp (saturating),13.223481201908399,266
+4 nM,log-dose interp (saturating),32.754612186837115,267
+4 nM,log-dose interp (saturating),16.64006827608352,268
+4 nM,log-dose interp (saturating),2.089377276437246,269
+4 nM,log-dose interp (saturating),11.597693230271412,270
+4 nM,log-dose interp (saturating),6.534449387980443,271
+4 nM,log-dose interp (saturating),21.774174943551053,272
+4 nM,log-dose interp (saturating),3.8612562296427706,273
+4 nM,log-dose interp (saturating),14.719909736253033,274
+4 nM,log-dose interp (saturating),26.111395237281833,275
+4 nM,log-dose interp (saturating),4.2756449439461965,276
+4 nM,log-dose interp (saturating),23.286925476404534,369
+4 nM,log-dose interp (saturating),3.26931793567381,370
+4 nM,log-dose interp (saturating),3.792294626872254,371
+4 nM,log-dose interp (saturating),6.7249901964119045,372
+4 nM,log-dose interp (saturating),20.84670090927118,373
+4 nM,log-dose interp (saturating),9.801508459459525,374
+4 nM,log-dose interp (saturating),3.0990887237771543,375
+4 nM,log-dose interp (saturating),13.199833608404136,376
+4 nM,log-dose interp (saturating),17.05722992833577,377
+4 nM,log-dose interp (saturating),16.059193080011287,378
+4 nM,log-dose interp (saturating),11.952151994362389,379
+4 nM,log-dose interp (saturating),18.12117754151753,380
+4 nM,log-dose interp (saturating),3.290331248381516,381
+4 nM,log-dose interp (saturating),13.204926427277172,382
+4 nM,log-dose interp (saturating),6.738549313512535,383
+4 nM,log-dose interp (saturating),12.969033170111576,384
+4 nM,log-dose interp (saturating),5.1922410223779,385
+4 nM,log-dose interp (saturating),2.994826764834186,386
+4 nM,log-dose interp (saturating),10.815452526818012,387
+4 nM,log-dose interp (saturating),20.685121356069782,388
+4 nM,log-dose interp (saturating),15.578609014737154,389
+4 nM,log-dose interp (saturating),13.514270574769593,390
+4 nM,log-dose interp (saturating),17.185386114621533,391
+4 nM,log-dose interp (saturating),13.038719914901925,525
+4 nM,log-dose interp (saturating),4.457101122789802,526
+4 nM,log-dose interp (saturating),2.0852535300066455,527
+4 nM,log-dose interp (saturating),5.6980754221536705,528
+4 nM,log-dose interp (saturating),7.903587690952363,529
+4 nM,log-dose interp (saturating),6.384681089724395,530
+4 nM,log-dose interp (saturating),9.528521757830516,531
+4 nM,log-dose interp (saturating),14.116654424136096,532
+4 nM,log-dose interp (saturating),3.81681646061995,533
+4 nM,log-dose interp (saturating),12.952892129555735,534
+4 nM,log-dose interp (saturating),20.9359804783018,535
+4 nM,log-dose interp (saturating),13.466697519653392,536
+4 nM,log-dose interp (saturating),18.145283405781626,537
+4 nM,log-dose interp (saturating),4.701653545343774,538
+4 nM,log-dose interp (saturating),5.64261807609895,539
+4 nM,log-dose interp (saturating),27.46074059374719,540
+4 nM,log-dose interp (saturating),3.4649756693458764,541
+4 nM,log-dose interp (saturating),1.3035973842506436,542
+4 nM,log-dose interp (saturating),9.69456955289437,543
+4 nM,log-dose interp (saturating),13.221939194936045,544
+4 nM,log-dose interp (saturating),5.71209006466973,545
+4 nM,log-dose interp (saturating),4.889727547109554,679
+4 nM,log-dose interp (saturating),15.783696949841703,680
+4 nM,log-dose interp (saturating),4.431090148944598,681
+4 nM,log-dose interp (saturating),2.505519913482799,682
+4 nM,log-dose interp (saturating),20.06759494974525,683
+4 nM,log-dose interp (saturating),3.479098566151732,684
+4 nM,log-dose interp (saturating),9.680999885072875,685
+4 nM,log-dose interp (saturating),21.341326221780186,686
+4 nM,log-dose interp (saturating),7.068402544783408,687
+4 nM,log-dose interp (saturating),24.672195859138878,688
+4 nM,log-dose interp (saturating),11.401252383954056,689
+4 nM,log-dose interp (saturating),4.245710758372171,690
+4 nM,log-dose interp (saturating),24.690243587510807,691
+4 nM,log-dose interp (saturating),12.549089350006032,692
+4 nM,log-dose interp (saturating),3.8727856175083244,693
+4 nM,log-dose interp (saturating),2.728438245447531,694
+4 nM,log-dose interp (saturating),8.953672240228425,695
+4 nM,log-dose interp (saturating),1.0942117104634235,696
+4 nM,log-dose interp (saturating),3.8226900124614662,697
+4 nM,log-dose interp (saturating),25.68261094861451,698
+4 nM,nearest-dose template,2.505026282688395,0
+4 nM,nearest-dose template,6.268916797786975,1
+4 nM,nearest-dose template,6.901550052924407,2
+4 nM,nearest-dose template,6.679180403735523,3
+4 nM,nearest-dose template,1.8584687054814648,4
+4 nM,nearest-dose template,1.153369955649956,5
+4 nM,nearest-dose template,6.526776254982372,6
+4 nM,nearest-dose template,10.0621259458022,7
+4 nM,nearest-dose template,8.212652908200363,8
+4 nM,nearest-dose template,3.027039754672848,9
+4 nM,nearest-dose template,9.572267203429597,10
+4 nM,nearest-dose template,8.046337078180228,11
+4 nM,nearest-dose template,7.839582426794525,12
+4 nM,nearest-dose template,4.872750818687986,13
+4 nM,nearest-dose template,7.228072234590154,14
+4 nM,nearest-dose template,4.089040597639141,15
+4 nM,nearest-dose template,2.201657363370123,16
+4 nM,nearest-dose template,13.710407817033705,17
+4 nM,nearest-dose template,1.187895282549618,18
+4 nM,nearest-dose template,4.144521528666041,19
+4 nM,nearest-dose template,10.556586466210677,20
+4 nM,nearest-dose template,7.1762408334566405,21
+4 nM,nearest-dose template,7.05777507873716,22
+4 nM,nearest-dose template,10.051944314913012,23
+4 nM,nearest-dose template,5.953559218028836,24
+4 nM,nearest-dose template,8.422174168888397,55
+4 nM,nearest-dose template,4.220080068423491,56
+4 nM,nearest-dose template,5.055826810255723,57
+4 nM,nearest-dose template,10.786165487385016,58
+4 nM,nearest-dose template,12.771554392993215,59
+4 nM,nearest-dose template,2.594146276700335,60
+4 nM,nearest-dose template,15.62462483343707,61
+4 nM,nearest-dose template,4.157636483510194,62
+4 nM,nearest-dose template,4.120934523783598,63
+4 nM,nearest-dose template,11.839239159890278,225
+4 nM,nearest-dose template,7.378938155563183,226
+4 nM,nearest-dose template,12.199382945036005,227
+4 nM,nearest-dose template,8.519829050127026,228
+4 nM,nearest-dose template,22.07367887706077,229
+4 nM,nearest-dose template,16.751555292596244,230
+4 nM,nearest-dose template,5.296486388629375,231
+4 nM,nearest-dose template,19.376071432445208,232
+4 nM,nearest-dose template,7.8981515916029865,233
+4 nM,nearest-dose template,12.697242970183838,234
+4 nM,nearest-dose template,14.54494935698667,235
+4 nM,nearest-dose template,14.684023112330252,236
+4 nM,nearest-dose template,2.1606216035707373,237
+4 nM,nearest-dose template,21.658122074647483,238
+4 nM,nearest-dose template,6.707180460449447,239
+4 nM,nearest-dose template,3.7207482812563106,240
+4 nM,nearest-dose template,18.97031261081264,241
+4 nM,nearest-dose template,15.323553105854614,242
+4 nM,nearest-dose template,11.183548463061127,243
+4 nM,nearest-dose template,6.314850061852363,255
+4 nM,nearest-dose template,1.3689222297812556,256
+4 nM,nearest-dose template,15.708125537547565,257
+4 nM,nearest-dose template,33.62612794159264,258
+4 nM,nearest-dose template,5.973316432944714,259
+4 nM,nearest-dose template,17.89784791073516,260
+4 nM,nearest-dose template,17.044878130344575,261
+4 nM,nearest-dose template,3.8576654028007744,262
+4 nM,nearest-dose template,12.32532415174743,263
+4 nM,nearest-dose template,22.771775536558884,264
+4 nM,nearest-dose template,3.843805745755699,265
+4 nM,nearest-dose template,13.223481201908399,266
+4 nM,nearest-dose template,32.754612186837115,267
+4 nM,nearest-dose template,16.64006827608352,268
+4 nM,nearest-dose template,2.089377276437246,269
+4 nM,nearest-dose template,11.597693230271412,270
+4 nM,nearest-dose template,6.534449387980443,271
+4 nM,nearest-dose template,21.774174943551053,272
+4 nM,nearest-dose template,3.8612562296427706,273
+4 nM,nearest-dose template,14.719909736253033,274
+4 nM,nearest-dose template,26.111395237281833,275
+4 nM,nearest-dose template,4.2756449439461965,276
+4 nM,nearest-dose template,23.286925476404534,369
+4 nM,nearest-dose template,3.26931793567381,370
+4 nM,nearest-dose template,3.792294626872254,371
+4 nM,nearest-dose template,6.7249901964119045,372
+4 nM,nearest-dose template,20.84670090927118,373
+4 nM,nearest-dose template,9.801508459459525,374
+4 nM,nearest-dose template,3.0990887237771543,375
+4 nM,nearest-dose template,13.199833608404136,376
+4 nM,nearest-dose template,17.05722992833577,377
+4 nM,nearest-dose template,16.059193080011287,378
+4 nM,nearest-dose template,11.952151994362389,379
+4 nM,nearest-dose template,18.12117754151753,380
+4 nM,nearest-dose template,3.290331248381516,381
+4 nM,nearest-dose template,13.204926427277172,382
+4 nM,nearest-dose template,6.738549313512535,383
+4 nM,nearest-dose template,12.969033170111576,384
+4 nM,nearest-dose template,5.1922410223779,385
+4 nM,nearest-dose template,2.994826764834186,386
+4 nM,nearest-dose template,10.815452526818012,387
+4 nM,nearest-dose template,20.685121356069782,388
+4 nM,nearest-dose template,15.578609014737154,389
+4 nM,nearest-dose template,13.514270574769593,390
+4 nM,nearest-dose template,17.185386114621533,391
+4 nM,nearest-dose template,13.038719914901925,525
+4 nM,nearest-dose template,4.457101122789802,526
+4 nM,nearest-dose template,2.0852535300066455,527
+4 nM,nearest-dose template,5.6980754221536705,528
+4 nM,nearest-dose template,7.903587690952363,529
+4 nM,nearest-dose template,6.384681089724395,530
+4 nM,nearest-dose template,9.528521757830516,531
+4 nM,nearest-dose template,14.116654424136096,532
+4 nM,nearest-dose template,3.81681646061995,533
+4 nM,nearest-dose template,12.952892129555735,534
+4 nM,nearest-dose template,20.9359804783018,535
+4 nM,nearest-dose template,13.466697519653392,536
+4 nM,nearest-dose template,18.145283405781626,537
+4 nM,nearest-dose template,4.701653545343774,538
+4 nM,nearest-dose template,5.64261807609895,539
+4 nM,nearest-dose template,27.46074059374719,540
+4 nM,nearest-dose template,3.4649756693458764,541
+4 nM,nearest-dose template,1.3035973842506436,542
+4 nM,nearest-dose template,9.69456955289437,543
+4 nM,nearest-dose template,13.221939194936045,544
+4 nM,nearest-dose template,5.71209006466973,545
+4 nM,nearest-dose template,4.889727547109554,679
+4 nM,nearest-dose template,15.783696949841703,680
+4 nM,nearest-dose template,4.431090148944598,681
+4 nM,nearest-dose template,2.505519913482799,682
+4 nM,nearest-dose template,20.06759494974525,683
+4 nM,nearest-dose template,3.479098566151732,684
+4 nM,nearest-dose template,9.680999885072875,685
+4 nM,nearest-dose template,21.341326221780186,686
+4 nM,nearest-dose template,7.068402544783408,687
+4 nM,nearest-dose template,24.672195859138878,688
+4 nM,nearest-dose template,11.401252383954056,689
+4 nM,nearest-dose template,4.245710758372171,690
+4 nM,nearest-dose template,24.690243587510807,691
+4 nM,nearest-dose template,12.549089350006032,692
+4 nM,nearest-dose template,3.8727856175083244,693
+4 nM,nearest-dose template,2.728438245447531,694
+4 nM,nearest-dose template,8.953672240228425,695
+4 nM,nearest-dose template,1.0942117104634235,696
+4 nM,nearest-dose template,3.8226900124614662,697
+4 nM,nearest-dose template,25.68261094861451,698
+4 nM,control template (ignore dose),28.902229629559795,0
+4 nM,control template (ignore dose),16.43643150760057,1
+4 nM,control template (ignore dose),16.48510538895821,2
+4 nM,control template (ignore dose),16.91646743970081,3
+4 nM,control template (ignore dose),29.516385662270324,4
+4 nM,control template (ignore dose),25.266798328879155,5
+4 nM,control template (ignore dose),34.05638597071593,6
+4 nM,control template (ignore dose),11.437454642051643,7
+4 nM,control template (ignore dose),15.220514978250527,8
+4 nM,control template (ignore dose),23.18425370062717,9
+4 nM,control template (ignore dose),39.364455081658974,10
+4 nM,control template (ignore dose),15.791517057701906,11
+4 nM,control template (ignore dose),16.67052786109478,12
+4 nM,control template (ignore dose),19.73410333030101,13
+4 nM,control template (ignore dose),17.62901529551348,14
+4 nM,control template (ignore dose),20.493047420916383,15
+4 nM,control template (ignore dose),29.95334318262353,16
+4 nM,control template (ignore dose),7.4635907798310726,17
+4 nM,control template (ignore dose),26.434277598066995,18
+4 nM,control template (ignore dose),21.62248760622984,19
+4 nM,control template (ignore dose),13.221525212858062,20
+4 nM,control template (ignore dose),17.11909596764396,21
+4 nM,control template (ignore dose),17.67417774740313,22
+4 nM,control template (ignore dose),39.349239953712036,23
+4 nM,control template (ignore dose),17.84765489780017,24
+4 nM,control template (ignore dose),37.88759388709272,55
+4 nM,control template (ignore dose),18.952923750168267,56
+4 nM,control template (ignore dose),29.254619545734982,57
+4 nM,control template (ignore dose),40.875734425173725,58
+4 nM,control template (ignore dose),7.785010086255085,59
+4 nM,control template (ignore dose),22.849376601365922,60
+4 nM,control template (ignore dose),6.117433500804462,61
+4 nM,control template (ignore dose),32.147667931867986,62
+4 nM,control template (ignore dose),21.435309397250236,63
+4 nM,control template (ignore dose),10.312105112634224,225
+4 nM,control template (ignore dose),17.623014128349734,226
+4 nM,control template (ignore dose),13.692291743592252,227
+4 nM,control template (ignore dose),14.475021889802822,228
+4 nM,control template (ignore dose),1.225147731413371,229
+4 nM,control template (ignore dose),3.1285374040753378,230
+4 nM,control template (ignore dose),17.87718039074288,231
+4 nM,control template (ignore dose),6.429522531860868,232
+4 nM,control template (ignore dose),16.280577284018495,233
+4 nM,control template (ignore dose),9.055700181593165,234
+4 nM,control template (ignore dose),6.732199548277561,235
+4 nM,control template (ignore dose),8.246698846306563,236
+4 nM,control template (ignore dose),23.54117989251704,237
+4 nM,control template (ignore dose),1.1172554403847572,238
+4 nM,control template (ignore dose),28.63445051282312,239
+4 nM,control template (ignore dose),22.347183993446382,240
+4 nM,control template (ignore dose),1.4253771342025803,241
+4 nM,control template (ignore dose),5.918740557758048,242
+4 nM,control template (ignore dose),12.484055022878652,243
+4 nM,control template (ignore dose),33.78530275164503,255
+4 nM,control template (ignore dose),28.00008694255194,256
+4 nM,control template (ignore dose),4.0611074117992665,257
+4 nM,control template (ignore dose),15.68856176395427,258
+4 nM,control template (ignore dose),29.764609418035153,259
+4 nM,control template (ignore dose),4.125721717429431,260
+4 nM,control template (ignore dose),3.7975249720622886,261
+4 nM,control template (ignore dose),19.339342498950856,262
+4 nM,control template (ignore dose),42.753451045387486,263
+4 nM,control template (ignore dose),2.797898216910883,264
+4 nM,control template (ignore dose),22.619463697767735,265
+4 nM,control template (ignore dose),8.829173714283547,266
+4 nM,control template (ignore dose),14.692854163921309,267
+4 nM,control template (ignore dose),5.044471839901797,268
+4 nM,control template (ignore dose),23.704327195232715,269
+4 nM,control template (ignore dose),11.497898538823621,270
+4 nM,control template (ignore dose),16.63045886034293,271
+4 nM,control template (ignore dose),2.4448289298633026,272
+4 nM,control template (ignore dose),22.238501143022603,273
+4 nM,control template (ignore dose),7.065567593710777,274
+4 nM,control template (ignore dose),6.0815659538669635,275
+4 nM,control template (ignore dose),28.531206873871334,276
+4 nM,control template (ignore dose),3.444250536552298,369
+4 nM,control template (ignore dose),23.7166864654853,370
+4 nM,control template (ignore dose),30.632129711856038,371
+4 nM,control template (ignore dose),16.123983620743505,372
+4 nM,control template (ignore dose),2.0927861876611606,373
+4 nM,control template (ignore dose),11.621102616407722,374
+4 nM,control template (ignore dose),21.612474749585864,375
+4 nM,control template (ignore dose),7.3695523578981845,376
+4 nM,control template (ignore dose),5.469950359416748,377
+4 nM,control template (ignore dose),4.998730258931956,378
+4 nM,control template (ignore dose),11.944008996817212,379
+4 nM,control template (ignore dose),3.7394789211191317,380
+4 nM,control template (ignore dose),22.962731284083073,381
+4 nM,control template (ignore dose),42.30113115247295,382
+4 nM,control template (ignore dose),17.958775379786694,383
+4 nM,control template (ignore dose),8.033026759421112,384
+4 nM,control template (ignore dose),14.775708009780264,385
+4 nM,control template (ignore dose),24.095841087388848,386
+4 nM,control template (ignore dose),12.227647170730208,387
+4 nM,control template (ignore dose),0.8576599068020888,388
+4 nM,control template (ignore dose),6.789302302762593,389
+4 nM,control template (ignore dose),9.342445680737988,390
+4 nM,control template (ignore dose),3.0021171385182175,391
+4 nM,control template (ignore dose),9.706817112869674,525
+4 nM,control template (ignore dose),18.452195502849424,526
+4 nM,control template (ignore dose),29.14875339714349,527
+4 nM,control template (ignore dose),34.39791759164878,528
+4 nM,control template (ignore dose),32.61276025841687,529
+4 nM,control template (ignore dose),19.040322166125968,530
+4 nM,control template (ignore dose),13.816747710967709,531
+4 nM,control template (ignore dose),8.14611029771417,532
+4 nM,control template (ignore dose),31.9295235487152,533
+4 nM,control template (ignore dose),9.02812655374584,534
+4 nM,control template (ignore dose),1.0255968734594956,535
+4 nM,control template (ignore dose),7.080487203832169,536
+4 nM,control template (ignore dose),3.9207353842243067,537
+4 nM,control template (ignore dose),20.5630400563122,538
+4 nM,control template (ignore dose),29.300845391674933,539
+4 nM,control template (ignore dose),9.099071723596436,540
+4 nM,control template (ignore dose),30.160873036282066,541
+4 nM,control template (ignore dose),25.441514123858838,542
+4 nM,control template (ignore dose),13.771200329607169,543
+4 nM,control template (ignore dose),9.782959085340453,544
+4 nM,control template (ignore dose),19.248849409056,545
+4 nM,control template (ignore dose),31.288616991463265,679
+4 nM,control template (ignore dose),6.587103810488065,680
+4 nM,control template (ignore dose),30.00033853429096,681
+4 nM,control template (ignore dose),21.495322538820904,682
+4 nM,control template (ignore dose),2.4680531617787014,683
+4 nM,control template (ignore dose),20.519496907307893,684
+4 nM,control template (ignore dose),14.568495560981859,685
+4 nM,control template (ignore dose),1.7515724617444453,686
+4 nM,control template (ignore dose),17.910266635385327,687
+4 nM,control template (ignore dose),4.224806332301897,688
+4 nM,control template (ignore dose),11.779444687049315,689
+4 nM,control template (ignore dose),21.764784583847987,690
+4 nM,control template (ignore dose),58.58318282024504,691
+4 nM,control template (ignore dose),7.599526014443808,692
+4 nM,control template (ignore dose),22.230524359327802,693
+4 nM,control template (ignore dose),23.04481493269257,694
+4 nM,control template (ignore dose),14.758916115167592,695
+4 nM,control template (ignore dose),25.443442568701208,696
+4 nM,control template (ignore dose),24.063403667492295,697
+4 nM,control template (ignore dose),6.288092434553808,698

@@ -1,0 +1,13 @@
+endpoint,n,alpha
+E1 univariate unanchored,6,0.05
+E2 univariate anchored,6,0.035
+E3 multivariate size-4 anchored,6,0.03875
+E4 multivariate 10-feature anchored,6,0.0425
+E1 univariate unanchored,10,0.045
+E2 univariate anchored,10,0.04
+E3 multivariate size-4 anchored,10,0.0425
+E4 multivariate 10-feature anchored,10,0.0375
+E1 univariate unanchored,16,0.03875
+E2 univariate anchored,16,0.04875
+E3 multivariate size-4 anchored,16,0.0425
+E4 multivariate 10-feature anchored,16,0.05

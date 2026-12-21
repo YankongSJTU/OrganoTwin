@@ -1,0 +1,41 @@
+endpoint,n,power
+E1 univariate unanchored,4,0.31125
+E2 univariate anchored,4,0.78875
+E3 multivariate size-4 anchored,4,0.98125
+E4 multivariate 10-feature anchored,4,0.95875
+E1 univariate unanchored,6,0.59875
+E2 univariate anchored,6,0.98875
+E3 multivariate size-4 anchored,6,1.0
+E4 multivariate 10-feature anchored,6,1.0
+E1 univariate unanchored,8,0.79875
+E2 univariate anchored,8,1.0
+E3 multivariate size-4 anchored,8,1.0
+E4 multivariate 10-feature anchored,8,1.0
+E1 univariate unanchored,10,0.8675
+E2 univariate anchored,10,1.0
+E3 multivariate size-4 anchored,10,1.0
+E4 multivariate 10-feature anchored,10,1.0
+E1 univariate unanchored,12,0.935
+E2 univariate anchored,12,1.0
+E3 multivariate size-4 anchored,12,1.0
+E4 multivariate 10-feature anchored,12,1.0
+E1 univariate unanchored,16,0.98625
+E2 univariate anchored,16,1.0
+E3 multivariate size-4 anchored,16,1.0
+E4 multivariate 10-feature anchored,16,1.0
+E1 univariate unanchored,20,0.995
+E2 univariate anchored,20,1.0
+E3 multivariate size-4 anchored,20,1.0
+E4 multivariate 10-feature anchored,20,1.0
+E1 univariate unanchored,24,1.0
+E2 univariate anchored,24,1.0
+E3 multivariate size-4 anchored,24,1.0
+E4 multivariate 10-feature anchored,24,1.0
+E1 univariate unanchored,28,1.0
+E2 univariate anchored,28,1.0
+E3 multivariate size-4 anchored,28,1.0
+E4 multivariate 10-feature anchored,28,1.0
+E1 univariate unanchored,32,1.0
+E2 univariate anchored,32,1.0
+E3 multivariate size-4 anchored,32,1.0
+E4 multivariate 10-feature anchored,32,1.0

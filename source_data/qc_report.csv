@@ -1,0 +1,3 @@
+level,code,message,detail
+info,I001-power,min group size 5,n>=8-12 per group is recommended to detect ~20% size effects
+info,I002-crosssectional,cross-sectional design (each organoid imaged once),"trajectories are population means; regime/transfer analyses apply, per-organoid trajectory generation does not"

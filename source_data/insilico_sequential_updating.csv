@@ -1,0 +1,28 @@
+held,k,strategy,mape
+A,1,prior only,16.07671095165828
+A,1,own data only,16.857296361671185
+A,1,EB-shrunk (prior + own),11.3278102811786
+A,2,prior only,15.860797026134838
+A,2,own data only,11.842491480637465
+A,2,EB-shrunk (prior + own),10.255135229914893
+A,3,prior only,15.48881577799256
+A,3,own data only,13.730910944261765
+A,3,EB-shrunk (prior + own),12.29955877561383
+B,1,prior only,16.298971748630727
+B,1,own data only,18.89122125473733
+B,1,EB-shrunk (prior + own),11.686743409749454
+B,2,prior only,15.247400811635739
+B,2,own data only,14.146671642343271
+B,2,EB-shrunk (prior + own),11.270550061435314
+B,3,prior only,15.246913197298092
+B,3,own data only,13.915304997303707
+B,3,EB-shrunk (prior + own),13.188772303004274
+C,1,prior only,9.48308230787164
+C,1,own data only,13.52506748789896
+C,1,EB-shrunk (prior + own),8.542793008530808
+C,2,prior only,10.481762838976376
+C,2,own data only,11.87907846541489
+C,2,EB-shrunk (prior + own),9.635768851259147
+C,3,prior only,11.39637749311286
+C,3,own data only,11.462961647352673
+C,3,EB-shrunk (prior + own),10.391895034114658

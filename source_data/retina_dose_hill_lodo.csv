@@ -1,0 +1,13 @@
+held-out dose,model,median MAPE,n
+1 nM,Hill(unseen dose),11.670593073205616,136
+1 nM,log-dose interp (saturating),6.57115014333243,136
+1 nM,nearest-dose template,11.521712688348508,136
+1 nM,control template (ignore dose),16.135288369273564,136
+2 nM,Hill(unseen dose),10.589685828374432,115
+2 nM,log-dose interp (saturating),10.513628251559041,115
+2 nM,nearest-dose template,10.455353818325516,115
+2 nM,control template (ignore dose),19.457426814914047,115
+4 nM,Hill(unseen dose),13.863592495454569,139
+4 nM,log-dose interp (saturating),8.422174168888397,139
+4 nM,nearest-dose template,8.422174168888397,139
+4 nM,control template (ignore dose),16.48510538895821,139

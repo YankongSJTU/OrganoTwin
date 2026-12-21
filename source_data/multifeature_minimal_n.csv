@@ -1,0 +1,5 @@
+endpoint,minimal_n
+E1 univariate unanchored,10
+E2 univariate anchored,6
+E3 multivariate size-4 anchored,4
+E4 multivariate 10-feature anchored,4
