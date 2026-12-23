@@ -67,6 +67,6 @@ manuscript. Files are flat, UTF-8, comma-separated, with a header row; the
   re-derives the headline numbers from the bundled data and checks them against
   the published values; its own output tables (under `results_paper/`) are
   organised by reproduction step rather than by figure.
-- Patient-derived organoid cohort (fig. 5, K–O; table S8): no source-data tables are
+- Patient-derived organoid cohort (fig. 6, A–E; table S8): no source-data tables are
   deposited. The data, including the per-figure source data, are available from the
   corresponding author on reasonable request (see `scripts/analysis/pdo_longitudinal.py`).

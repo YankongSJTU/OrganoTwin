@@ -122,9 +122,9 @@ Outputs land in `$ORGANOTWIN_RESULTS`; CSV names match the files in
 * `common.py` holds the shared loaders, the cell-line code map for the spheroid
   vendor file, and the data / results roots.
 
-### Patient-derived tumor organoids (fig. 5, K–O; table S8) — data not distributed
+### Patient-derived tumor organoids (fig. 6, A–E; table S8) — data not distributed
 
-`pdo_longitudinal.py` (fig. 5, K–O; table S8) and `pdo_decision_calls.py` (fig. 5O) are the
+`pdo_longitudinal.py` (fig. 6, A–E; table S8) and `pdo_decision_calls.py` (fig. 6E) are the
 final scripts behind the patient-derived cohort. The underlying tables are **not** in the
 repository: they are available from the corresponding author on reasonable request. Place
 `pdo_crc_well_area.csv` and `pdo_crc_ctg.csv` in `data/pdo_crc/` (or point

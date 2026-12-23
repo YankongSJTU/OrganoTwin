@@ -1,6 +1,6 @@
 """Patient-derived colorectal tumor organoids (3 patients x 3 drugs x 9 doses x 3 wells,
 brightfield days 0-12 + day-12 CTG): dose-resolved pharmacodynamics, imaging-vs-CTG
-concordance, and leave-one-patient-out forecasting.  -> Fig. 5 (K-O), table S8.
+concordance, and leave-one-patient-out forecasting.  -> Fig. 6 (A-E), table S8.
 
 Inputs  : data/pdo_crc/pdo_crc_well_area.csv, data/pdo_crc/pdo_crc_ctg.csv
 Data    : the two tables are NOT distributed with the code (patient-derived; available from
