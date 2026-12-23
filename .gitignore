@@ -9,3 +9,9 @@ results_paper/
 *.tiff
 .ipynb_checkpoints/
 results/
+
+# patient-derived organoid data are not distributed (available from the corresponding author);
+# keep locally placed or regenerated copies out of the repository
+data/
+source_data/pdo_*.csv
+results/pdo_*
