@@ -129,5 +129,7 @@ final scripts behind the patient-derived cohort. The underlying tables are **not
 repository: they are available from the corresponding author on reasonable request. Place
 `pdo_crc_well_area.csv` and `pdo_crc_ctg.csv` in `data/pdo_crc/` (or point
 `ORGANOTWIN_PDO_DIR` at the folder), then run `pdo_longitudinal.py` followed by
-`pdo_decision_calls.py`. Their per-well output tables are git-ignored and not for
+`pdo_decision_calls.py`, then `pdo_sensitivity.py` (robustness checks quoted in the text:
+the 5 µM cisplatin arm retained, responsive calls without the trivial arms, the fold error on
+the headline statistic). Their per-well output tables are git-ignored and not for
 redistribution. There is no reviewer-mode reproduction step for this cohort.
